@@ -10,11 +10,11 @@ categories = ["command-line-utilities", "development-tools", "filesystem"]
 license.workspace = true
 
 [dependencies]
-arrayvec = "0.7.8"
+arrayvec = "0.7.9"
 dirs = "7.0.0"
 error-stack = { version = "0.8.0", default-features = false, optional = true }
-itoa = "1.0.18"
-rustix = { version = "1.1.5", features = ["fs", "mm", "process", "net", "event", "linux_latest"] }
+itoa = "1.0.19"
+rustix = { version = "1.1.6", features = ["fs", "mm", "process", "net", "event", "linux_latest"] }
 thiserror = "2.0.21"
 
 [dev-dependencies]

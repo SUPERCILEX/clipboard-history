@@ -1086,7 +1086,7 @@ fn garbage_collect(
                 |Response {
                      sequence_number: _,
                      value: RemoveResponse { error },
-                 }| { error.map_or_else(|| Ok(()), |e| Err(e.into())) },
+                 }| { error.map_or(Ok(()), |e| Err(e.into())) },
             )
         };
         let mut pending_requests = 0;

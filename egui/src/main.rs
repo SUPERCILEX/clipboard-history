@@ -736,11 +736,13 @@ fn entry_ui(
                         vec![
                             LayoutSection {
                                 leading_space: 0.0,
+                                wrap_indent: 0.0,
                                 byte_range: ByteIndex(0)..ByteIndex(start),
                                 format: format.clone(),
                             },
                             LayoutSection {
                                 leading_space: 0.0,
+                                wrap_indent: 0.0,
                                 byte_range: ByteIndex(start)..ByteIndex(end),
                                 format: TextFormat {
                                     underline: Stroke::new(1f32, ui.visuals().strong_text_color()),
@@ -749,6 +751,7 @@ fn entry_ui(
                             },
                             LayoutSection {
                                 leading_space: 0.0,
+                                wrap_indent: 0.0,
                                 byte_range: ByteIndex(end)..ByteIndex(one_liner.len()),
                                 format,
                             },
@@ -756,6 +759,7 @@ fn entry_ui(
                     } else {
                         vec![LayoutSection {
                             leading_space: 0.0,
+                            wrap_indent: 0.0,
                             byte_range: ByteIndex(0)..ByteIndex(one_liner.len()),
                             format,
                         }]
@@ -1089,7 +1093,7 @@ mod loader {
                     .map(|e| match e {
                         CachedImage::Queued => 0,
                         CachedImage::Computed(image) => {
-                            image.pixels.capacity() * size_of::<egui::Color32>()
+                            size_of_val::<[egui::Color32]>(image.pixels())
                         }
                     })
                     .sum::<usize>()

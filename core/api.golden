@@ -16,7 +16,9 @@ pub fn clipboard_history_core::protocol::AddResponse::clone(&self) -> Self
 impl core::fmt::Debug for clipboard_history_core::protocol::AddResponse
 pub fn clipboard_history_core::protocol::AddResponse::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
 impl core::marker::Copy for clipboard_history_core::protocol::AddResponse
+impl core::marker::Forget for clipboard_history_core::protocol::AddResponse
 impl core::marker::Freeze for clipboard_history_core::protocol::AddResponse
+impl core::marker::Move for clipboard_history_core::protocol::AddResponse
 impl core::marker::Send for clipboard_history_core::protocol::AddResponse
 impl core::marker::Sync for clipboard_history_core::protocol::AddResponse
 impl core::marker::Unpin for clipboard_history_core::protocol::AddResponse
@@ -59,7 +61,9 @@ pub fn clipboard_history_core::protocol::IdNotFoundError::fmt(&self, &mut core::
 impl core::fmt::Display for clipboard_history_core::protocol::IdNotFoundError
 pub fn clipboard_history_core::protocol::IdNotFoundError::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
 impl core::marker::Copy for clipboard_history_core::protocol::IdNotFoundError
+impl core::marker::Forget for clipboard_history_core::protocol::IdNotFoundError
 impl core::marker::Freeze for clipboard_history_core::protocol::IdNotFoundError
+impl core::marker::Move for clipboard_history_core::protocol::IdNotFoundError
 impl core::marker::Send for clipboard_history_core::protocol::IdNotFoundError
 impl core::marker::Sync for clipboard_history_core::protocol::IdNotFoundError
 impl core::marker::Unpin for clipboard_history_core::protocol::IdNotFoundError
@@ -106,7 +110,9 @@ pub fn clipboard_history_core::protocol::MoveToFrontResponse::clone(&self) -> Se
 impl core::fmt::Debug for clipboard_history_core::protocol::MoveToFrontResponse
 pub fn clipboard_history_core::protocol::MoveToFrontResponse::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
 impl core::marker::Copy for clipboard_history_core::protocol::MoveToFrontResponse
+impl core::marker::Forget for clipboard_history_core::protocol::MoveToFrontResponse
 impl core::marker::Freeze for clipboard_history_core::protocol::MoveToFrontResponse
+impl core::marker::Move for clipboard_history_core::protocol::MoveToFrontResponse
 impl core::marker::Send for clipboard_history_core::protocol::MoveToFrontResponse
 impl core::marker::Sync for clipboard_history_core::protocol::MoveToFrontResponse
 impl core::marker::Unpin for clipboard_history_core::protocol::MoveToFrontResponse
@@ -157,7 +163,9 @@ pub fn clipboard_history_core::protocol::Request::clone(&self) -> Self
 impl core::fmt::Debug for clipboard_history_core::protocol::Request
 pub fn clipboard_history_core::protocol::Request::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
 impl core::marker::Copy for clipboard_history_core::protocol::Request
+impl core::marker::Forget for clipboard_history_core::protocol::Request
 impl core::marker::Freeze for clipboard_history_core::protocol::Request
+impl core::marker::Move for clipboard_history_core::protocol::Request
 impl core::marker::Send for clipboard_history_core::protocol::Request
 impl core::marker::Sync for clipboard_history_core::protocol::Request
 impl core::marker::Unpin for clipboard_history_core::protocol::Request
@@ -206,7 +214,9 @@ impl core::hash::Hash for clipboard_history_core::protocol::RingKind
 pub fn clipboard_history_core::protocol::RingKind::hash<__H: core::hash::Hasher>(&self, &mut __H)
 impl core::marker::Copy for clipboard_history_core::protocol::RingKind
 impl core::marker::StructuralPartialEq for clipboard_history_core::protocol::RingKind
+impl core::marker::Forget for clipboard_history_core::protocol::RingKind
 impl core::marker::Freeze for clipboard_history_core::protocol::RingKind
+impl core::marker::Move for clipboard_history_core::protocol::RingKind
 impl core::marker::Send for clipboard_history_core::protocol::RingKind
 impl core::marker::Sync for clipboard_history_core::protocol::RingKind
 impl core::marker::Unpin for clipboard_history_core::protocol::RingKind
@@ -245,7 +255,9 @@ pub fn clipboard_history_core::protocol::GarbageCollectResponse::clone(&self) ->
 impl core::fmt::Debug for clipboard_history_core::protocol::GarbageCollectResponse
 pub fn clipboard_history_core::protocol::GarbageCollectResponse::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
 impl core::marker::Copy for clipboard_history_core::protocol::GarbageCollectResponse
+impl core::marker::Forget for clipboard_history_core::protocol::GarbageCollectResponse
 impl core::marker::Freeze for clipboard_history_core::protocol::GarbageCollectResponse
+impl core::marker::Move for clipboard_history_core::protocol::GarbageCollectResponse
 impl core::marker::Send for clipboard_history_core::protocol::GarbageCollectResponse
 impl core::marker::Sync for clipboard_history_core::protocol::GarbageCollectResponse
 impl core::marker::Unpin for clipboard_history_core::protocol::GarbageCollectResponse
@@ -284,7 +296,9 @@ pub fn clipboard_history_core::protocol::RemoveResponse::clone(&self) -> Self
 impl core::fmt::Debug for clipboard_history_core::protocol::RemoveResponse
 pub fn clipboard_history_core::protocol::RemoveResponse::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
 impl core::marker::Copy for clipboard_history_core::protocol::RemoveResponse
+impl core::marker::Forget for clipboard_history_core::protocol::RemoveResponse
 impl core::marker::Freeze for clipboard_history_core::protocol::RemoveResponse
+impl core::marker::Move for clipboard_history_core::protocol::RemoveResponse
 impl core::marker::Send for clipboard_history_core::protocol::RemoveResponse
 impl core::marker::Sync for clipboard_history_core::protocol::RemoveResponse
 impl core::marker::Unpin for clipboard_history_core::protocol::RemoveResponse
@@ -320,7 +334,9 @@ pub clipboard_history_core::protocol::Response::value: T
 impl<T: core::clone::Clone> core::clone::Clone for clipboard_history_core::protocol::Response<T>
 pub fn clipboard_history_core::protocol::Response<T>::clone(&self) -> Self
 impl<T: core::marker::Copy> core::marker::Copy for clipboard_history_core::protocol::Response<T>
+impl<T> core::marker::Forget for clipboard_history_core::protocol::Response<T>
 impl<T> core::marker::Freeze for clipboard_history_core::protocol::Response<T> where T: core::marker::Freeze
+impl<T> core::marker::Move for clipboard_history_core::protocol::Response<T>
 impl<T> core::marker::Send for clipboard_history_core::protocol::Response<T> where T: core::marker::Send
 impl<T> core::marker::Sync for clipboard_history_core::protocol::Response<T> where T: core::marker::Sync
 impl<T> core::marker::Unpin for clipboard_history_core::protocol::Response<T> where T: core::marker::Unpin
@@ -360,7 +376,9 @@ pub fn clipboard_history_core::protocol::SwapResponse::clone(&self) -> Self
 impl core::fmt::Debug for clipboard_history_core::protocol::SwapResponse
 pub fn clipboard_history_core::protocol::SwapResponse::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
 impl core::marker::Copy for clipboard_history_core::protocol::SwapResponse
+impl core::marker::Forget for clipboard_history_core::protocol::SwapResponse
 impl core::marker::Freeze for clipboard_history_core::protocol::SwapResponse
+impl core::marker::Move for clipboard_history_core::protocol::SwapResponse
 impl core::marker::Send for clipboard_history_core::protocol::SwapResponse
 impl core::marker::Sync for clipboard_history_core::protocol::SwapResponse
 impl core::marker::Unpin for clipboard_history_core::protocol::SwapResponse
@@ -414,7 +432,9 @@ impl core::hash::Hash for clipboard_history_core::ring::Entry
 pub fn clipboard_history_core::ring::Entry::hash<__H: core::hash::Hasher>(&self, &mut __H)
 impl core::marker::Copy for clipboard_history_core::ring::Entry
 impl core::marker::StructuralPartialEq for clipboard_history_core::ring::Entry
+impl core::marker::Forget for clipboard_history_core::ring::Entry
 impl core::marker::Freeze for clipboard_history_core::ring::Entry
+impl core::marker::Move for clipboard_history_core::ring::Entry
 impl core::marker::Send for clipboard_history_core::ring::Entry
 impl core::marker::Sync for clipboard_history_core::ring::Entry
 impl core::marker::Unpin for clipboard_history_core::ring::Entry
@@ -450,7 +470,9 @@ pub clipboard_history_core::ring::Header::version: u8
 pub clipboard_history_core::ring::Header::write_head: u32
 impl core::default::Default for clipboard_history_core::ring::Header
 pub fn clipboard_history_core::ring::Header::default() -> Self
+impl core::marker::Forget for clipboard_history_core::ring::Header
 impl core::marker::Freeze for clipboard_history_core::ring::Header
+impl core::marker::Move for clipboard_history_core::ring::Header
 impl core::marker::Send for clipboard_history_core::ring::Header
 impl core::marker::Sync for clipboard_history_core::ring::Header
 impl core::marker::Unpin for clipboard_history_core::ring::Header
@@ -492,7 +514,9 @@ impl core::hash::Hash for clipboard_history_core::ring::InitializedEntry
 pub fn clipboard_history_core::ring::InitializedEntry::hash<__H: core::hash::Hasher>(&self, &mut __H)
 impl core::marker::Copy for clipboard_history_core::ring::InitializedEntry
 impl core::marker::StructuralPartialEq for clipboard_history_core::ring::InitializedEntry
+impl core::marker::Forget for clipboard_history_core::ring::InitializedEntry
 impl core::marker::Freeze for clipboard_history_core::ring::InitializedEntry
+impl core::marker::Move for clipboard_history_core::ring::InitializedEntry
 impl core::marker::Send for clipboard_history_core::ring::InitializedEntry
 impl core::marker::Sync for clipboard_history_core::ring::InitializedEntry
 impl core::marker::Unpin for clipboard_history_core::ring::InitializedEntry
@@ -541,11 +565,13 @@ pub type clipboard_history_core::ring::Mmap::Target = [u8]
 pub fn clipboard_history_core::ring::Mmap::deref(&self) -> &[u8]
 impl core::ops::drop::Drop for clipboard_history_core::ring::Mmap
 pub fn clipboard_history_core::ring::Mmap::drop(&mut self)
-impl core::marker::Freeze for clipboard_history_core::ring::Mmap
-impl core::marker::Unpin for clipboard_history_core::ring::Mmap
-impl core::marker::UnsafeUnpin for clipboard_history_core::ring::Mmap
+impl core::marker::Forget for clipboard_history_core::ring::Mmap
+impl core::marker::Freeze for clipboard_history_core::ring::Mmap where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze
+impl core::marker::Move for clipboard_history_core::ring::Mmap
+impl core::marker::Unpin for clipboard_history_core::ring::Mmap where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Unpin
+impl core::marker::UnsafeUnpin for clipboard_history_core::ring::Mmap where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin
 impl core::panic::unwind_safe::RefUnwindSafe for clipboard_history_core::ring::Mmap
-impl core::panic::unwind_safe::UnwindSafe for clipboard_history_core::ring::Mmap
+impl core::panic::unwind_safe::UnwindSafe for clipboard_history_core::ring::Mmap where core::ptr::non_null::NonNull<u8>: core::panic::unwind_safe::UnwindSafe
 impl<P, T> core::ops::deref::Receiver for clipboard_history_core::ring::Mmap where P: core::ops::deref::Deref<Target = T> + ?core::marker::Sized, T: ?core::marker::Sized
 pub type clipboard_history_core::ring::Mmap::Target = T
 impl<T, U> core::convert::Into<U> for clipboard_history_core::ring::Mmap where U: core::convert::From<T>
@@ -573,7 +599,9 @@ pub fn clipboard_history_core::ring::Entry::from(clipboard_history_core::ring::R
 impl core::ops::deref::Deref for clipboard_history_core::ring::RawEntry
 pub type clipboard_history_core::ring::RawEntry::Target = u32
 pub fn clipboard_history_core::ring::RawEntry::deref(&self) -> &Self::Target
+impl core::marker::Forget for clipboard_history_core::ring::RawEntry
 impl core::marker::Freeze for clipboard_history_core::ring::RawEntry
+impl core::marker::Move for clipboard_history_core::ring::RawEntry
 impl core::marker::Send for clipboard_history_core::ring::RawEntry
 impl core::marker::Sync for clipboard_history_core::ring::RawEntry
 impl core::marker::Unpin for clipboard_history_core::ring::RawEntry
@@ -614,13 +642,15 @@ pub unsafe fn clipboard_history_core::ring::Ring::set_len(&mut self, u32)
 pub fn clipboard_history_core::ring::Ring::write_head(&self) -> u32
 impl core::fmt::Debug for clipboard_history_core::ring::Ring
 pub fn clipboard_history_core::ring::Ring::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
-impl core::marker::Freeze for clipboard_history_core::ring::Ring
-impl core::marker::Send for clipboard_history_core::ring::Ring
-impl core::marker::Sync for clipboard_history_core::ring::Ring
-impl core::marker::Unpin for clipboard_history_core::ring::Ring
-impl core::marker::UnsafeUnpin for clipboard_history_core::ring::Ring
-impl core::panic::unwind_safe::RefUnwindSafe for clipboard_history_core::ring::Ring
-impl core::panic::unwind_safe::UnwindSafe for clipboard_history_core::ring::Ring
+impl core::marker::Forget for clipboard_history_core::ring::Ring
+impl core::marker::Freeze for clipboard_history_core::ring::Ring where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::num::niche_types::I32NotAllOnes: core::marker::Freeze
+impl core::marker::Move for clipboard_history_core::ring::Ring
+impl core::marker::Send for clipboard_history_core::ring::Ring where clipboard_history_core::ring::Mmap: core::marker::Send, core::num::niche_types::I32NotAllOnes: core::marker::Send
+impl core::marker::Sync for clipboard_history_core::ring::Ring where clipboard_history_core::ring::Mmap: core::marker::Sync, core::num::niche_types::I32NotAllOnes: core::marker::Sync
+impl core::marker::Unpin for clipboard_history_core::ring::Ring where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Unpin, core::num::niche_types::I32NotAllOnes: core::marker::Unpin
+impl core::marker::UnsafeUnpin for clipboard_history_core::ring::Ring where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::num::niche_types::I32NotAllOnes: core::marker::UnsafeUnpin
+impl core::panic::unwind_safe::RefUnwindSafe for clipboard_history_core::ring::Ring where core::num::niche_types::I32NotAllOnes: core::panic::unwind_safe::RefUnwindSafe
+impl core::panic::unwind_safe::UnwindSafe for clipboard_history_core::ring::Ring where core::ptr::non_null::NonNull<u8>: core::panic::unwind_safe::UnwindSafe, core::num::niche_types::I32NotAllOnes: core::panic::unwind_safe::UnwindSafe
 impl<T, U> core::convert::Into<U> for clipboard_history_core::ring::Ring where U: core::convert::From<T>
 pub fn clipboard_history_core::ring::Ring::into(self) -> U
 impl<T, U> core::convert::TryFrom<U> for clipboard_history_core::ring::Ring where U: core::convert::Into<T>
@@ -661,11 +691,13 @@ impl core::fmt::Debug for clipboard_history_core::Error
 pub fn clipboard_history_core::Error::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
 impl core::fmt::Display for clipboard_history_core::Error
 pub fn clipboard_history_core::Error::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
-impl core::marker::Freeze for clipboard_history_core::Error
-impl core::marker::Send for clipboard_history_core::Error
-impl core::marker::Sync for clipboard_history_core::Error
-impl core::marker::Unpin for clipboard_history_core::Error
-impl core::marker::UnsafeUnpin for clipboard_history_core::Error
+impl core::marker::Forget for clipboard_history_core::Error
+impl core::marker::Freeze for clipboard_history_core::Error where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::marker::PhantomData<core::io::error::ErrorData<core::io::error::CustomOwner>>: core::marker::Freeze, &'static str: core::marker::Freeze, alloc::string::String: core::marker::Freeze
+impl core::marker::Move for clipboard_history_core::Error
+impl core::marker::Send for clipboard_history_core::Error where core::io::error::repr::Repr: core::marker::Send, &'static str: core::marker::Send, alloc::string::String: core::marker::Send
+impl core::marker::Sync for clipboard_history_core::Error where core::io::error::repr::Repr: core::marker::Sync, alloc::string::String: core::marker::Sync
+impl core::marker::Unpin for clipboard_history_core::Error where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Unpin, &'static core::io::error::SimpleMessage: core::marker::Unpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Unpin, &'static str: core::marker::Unpin, alloc::string::String: core::marker::Unpin
+impl core::marker::UnsafeUnpin for clipboard_history_core::Error where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::marker::PhantomData<core::io::error::ErrorData<core::io::error::CustomOwner>>: core::marker::UnsafeUnpin, &'static str: core::marker::UnsafeUnpin, alloc::string::String: core::marker::UnsafeUnpin
 impl !core::panic::unwind_safe::RefUnwindSafe for clipboard_history_core::Error
 impl !core::panic::unwind_safe::UnwindSafe for clipboard_history_core::Error
 impl<E> error_stack::report::IntoReport for clipboard_history_core::Error where E: core::convert::Into<error_stack::report::Report<E>>
@@ -711,7 +743,9 @@ impl core::hash::Hash for clipboard_history_core::BucketAndIndex
 pub fn clipboard_history_core::BucketAndIndex::hash<__H: core::hash::Hasher>(&self, &mut __H)
 impl core::marker::Copy for clipboard_history_core::BucketAndIndex
 impl core::marker::StructuralPartialEq for clipboard_history_core::BucketAndIndex
+impl core::marker::Forget for clipboard_history_core::BucketAndIndex
 impl core::marker::Freeze for clipboard_history_core::BucketAndIndex
+impl core::marker::Move for clipboard_history_core::BucketAndIndex
 impl core::marker::Send for clipboard_history_core::BucketAndIndex
 impl core::marker::Sync for clipboard_history_core::BucketAndIndex
 impl core::marker::Unpin for clipboard_history_core::BucketAndIndex
@@ -742,7 +776,9 @@ impl<T> core::convert::From<T> for clipboard_history_core::BucketAndIndex
 pub fn clipboard_history_core::BucketAndIndex::from(T) -> T
 impl<T> error_stack::context::OpaqueAttachment for clipboard_history_core::BucketAndIndex where T: core::marker::Send + core::marker::Sync + 'static
 pub struct clipboard_history_core::LeaveBe
+impl core::marker::Forget for clipboard_history_core::LeaveBe
 impl core::marker::Freeze for clipboard_history_core::LeaveBe
+impl core::marker::Move for clipboard_history_core::LeaveBe
 impl core::marker::Send for clipboard_history_core::LeaveBe
 impl core::marker::Sync for clipboard_history_core::LeaveBe
 impl core::marker::Unpin for clipboard_history_core::LeaveBe
@@ -767,13 +803,15 @@ impl<T> core::convert::From<T> for clipboard_history_core::LeaveBe
 pub fn clipboard_history_core::LeaveBe::from(T) -> T
 impl<T> error_stack::context::OpaqueAttachment for clipboard_history_core::LeaveBe where T: core::marker::Send + core::marker::Sync + 'static
 pub struct clipboard_history_core::OwnedLockFile(_)
-impl core::marker::Freeze for clipboard_history_core::OwnedLockFile
-impl core::marker::Send for clipboard_history_core::OwnedLockFile
-impl core::marker::Sync for clipboard_history_core::OwnedLockFile
-impl core::marker::Unpin for clipboard_history_core::OwnedLockFile
-impl core::marker::UnsafeUnpin for clipboard_history_core::OwnedLockFile
-impl core::panic::unwind_safe::RefUnwindSafe for clipboard_history_core::OwnedLockFile
-impl core::panic::unwind_safe::UnwindSafe for clipboard_history_core::OwnedLockFile
+impl core::marker::Forget for clipboard_history_core::OwnedLockFile
+impl core::marker::Freeze for clipboard_history_core::OwnedLockFile where core::num::niche_types::I32NotAllOnes: core::marker::Freeze
+impl core::marker::Move for clipboard_history_core::OwnedLockFile
+impl core::marker::Send for clipboard_history_core::OwnedLockFile where core::num::niche_types::I32NotAllOnes: core::marker::Send
+impl core::marker::Sync for clipboard_history_core::OwnedLockFile where core::num::niche_types::I32NotAllOnes: core::marker::Sync
+impl core::marker::Unpin for clipboard_history_core::OwnedLockFile where core::num::niche_types::I32NotAllOnes: core::marker::Unpin
+impl core::marker::UnsafeUnpin for clipboard_history_core::OwnedLockFile where core::num::niche_types::I32NotAllOnes: core::marker::UnsafeUnpin
+impl core::panic::unwind_safe::RefUnwindSafe for clipboard_history_core::OwnedLockFile where core::num::niche_types::I32NotAllOnes: core::panic::unwind_safe::RefUnwindSafe
+impl core::panic::unwind_safe::UnwindSafe for clipboard_history_core::OwnedLockFile where core::num::niche_types::I32NotAllOnes: core::panic::unwind_safe::UnwindSafe
 impl<T, U> core::convert::Into<U> for clipboard_history_core::OwnedLockFile where U: core::convert::From<T>
 pub fn clipboard_history_core::OwnedLockFile::into(self) -> U
 impl<T, U> core::convert::TryFrom<U> for clipboard_history_core::OwnedLockFile where U: core::convert::Into<T>
@@ -805,11 +843,13 @@ impl core::ops::deref::DerefMut for clipboard_history_core::PathView<'_>
 pub fn clipboard_history_core::PathView<'_>::deref_mut(&mut self) -> &mut Self::Target
 impl core::ops::drop::Drop for clipboard_history_core::PathView<'_>
 pub fn clipboard_history_core::PathView<'_>::drop(&mut self)
-impl<'a> core::marker::Freeze for clipboard_history_core::PathView<'a>
-impl<'a> core::marker::Send for clipboard_history_core::PathView<'a>
-impl<'a> core::marker::Sync for clipboard_history_core::PathView<'a>
-impl<'a> core::marker::Unpin for clipboard_history_core::PathView<'a>
-impl<'a> core::marker::UnsafeUnpin for clipboard_history_core::PathView<'a>
+impl<'a> core::marker::Forget for clipboard_history_core::PathView<'a>
+impl<'a> core::marker::Freeze for clipboard_history_core::PathView<'a> where &'a mut std::path::PathBuf: core::marker::Freeze
+impl<'a> core::marker::Move for clipboard_history_core::PathView<'a>
+impl<'a> core::marker::Send for clipboard_history_core::PathView<'a> where alloc::raw_vec::RawVecInner: core::marker::Send
+impl<'a> core::marker::Sync for clipboard_history_core::PathView<'a> where alloc::raw_vec::RawVecInner: core::marker::Sync
+impl<'a> core::marker::Unpin for clipboard_history_core::PathView<'a> where &'a mut std::path::PathBuf: core::marker::Unpin
+impl<'a> core::marker::UnsafeUnpin for clipboard_history_core::PathView<'a> where &'a mut std::path::PathBuf: core::marker::UnsafeUnpin
 impl<'a> core::panic::unwind_safe::RefUnwindSafe for clipboard_history_core::PathView<'a>
 impl<'a> !core::panic::unwind_safe::UnwindSafe for clipboard_history_core::PathView<'a>
 impl<P, T> core::ops::deref::Receiver for clipboard_history_core::PathView<'a> where P: core::ops::deref::Deref<Target = T> + ?core::marker::Sized, T: ?core::marker::Sized
@@ -853,7 +893,9 @@ impl core::hash::Hash for clipboard_history_core::RingAndIndex
 pub fn clipboard_history_core::RingAndIndex::hash<__H: core::hash::Hasher>(&self, &mut __H)
 impl core::marker::Copy for clipboard_history_core::RingAndIndex
 impl core::marker::StructuralPartialEq for clipboard_history_core::RingAndIndex
+impl core::marker::Forget for clipboard_history_core::RingAndIndex
 impl core::marker::Freeze for clipboard_history_core::RingAndIndex
+impl core::marker::Move for clipboard_history_core::RingAndIndex
 impl core::marker::Send for clipboard_history_core::RingAndIndex
 impl core::marker::Sync for clipboard_history_core::RingAndIndex
 impl core::marker::Unpin for clipboard_history_core::RingAndIndex
@@ -884,7 +926,9 @@ impl<T> core::convert::From<T> for clipboard_history_core::RingAndIndex
 pub fn clipboard_history_core::RingAndIndex::from(T) -> T
 impl<T> error_stack::context::OpaqueAttachment for clipboard_history_core::RingAndIndex where T: core::marker::Send + core::marker::Sync + 'static
 pub struct clipboard_history_core::SendKillAndTakeover
+impl core::marker::Forget for clipboard_history_core::SendKillAndTakeover
 impl core::marker::Freeze for clipboard_history_core::SendKillAndTakeover
+impl core::marker::Move for clipboard_history_core::SendKillAndTakeover
 impl core::marker::Send for clipboard_history_core::SendKillAndTakeover
 impl core::marker::Sync for clipboard_history_core::SendKillAndTakeover
 impl core::marker::Unpin for clipboard_history_core::SendKillAndTakeover
@@ -909,7 +953,9 @@ impl<T> core::convert::From<T> for clipboard_history_core::SendKillAndTakeover
 pub fn clipboard_history_core::SendKillAndTakeover::from(T) -> T
 impl<T> error_stack::context::OpaqueAttachment for clipboard_history_core::SendKillAndTakeover where T: core::marker::Send + core::marker::Sync + 'static
 pub struct clipboard_history_core::SendQuitAndWait
+impl core::marker::Forget for clipboard_history_core::SendQuitAndWait
 impl core::marker::Freeze for clipboard_history_core::SendQuitAndWait
+impl core::marker::Move for clipboard_history_core::SendQuitAndWait
 impl core::marker::Send for clipboard_history_core::SendQuitAndWait
 impl core::marker::Sync for clipboard_history_core::SendQuitAndWait
 impl core::marker::Unpin for clipboard_history_core::SendQuitAndWait
@@ -947,11 +993,13 @@ impl core::ops::deref::DerefMut for clipboard_history_core::StringView<'_>
 pub fn clipboard_history_core::StringView<'_>::deref_mut(&mut self) -> &mut Self::Target
 impl core::ops::drop::Drop for clipboard_history_core::StringView<'_>
 pub fn clipboard_history_core::StringView<'_>::drop(&mut self)
-impl<'a> core::marker::Freeze for clipboard_history_core::StringView<'a>
-impl<'a> core::marker::Send for clipboard_history_core::StringView<'a>
-impl<'a> core::marker::Sync for clipboard_history_core::StringView<'a>
-impl<'a> core::marker::Unpin for clipboard_history_core::StringView<'a>
-impl<'a> core::marker::UnsafeUnpin for clipboard_history_core::StringView<'a>
+impl<'a> core::marker::Forget for clipboard_history_core::StringView<'a>
+impl<'a> core::marker::Freeze for clipboard_history_core::StringView<'a> where &'a mut alloc::string::String: core::marker::Freeze
+impl<'a> core::marker::Move for clipboard_history_core::StringView<'a>
+impl<'a> core::marker::Send for clipboard_history_core::StringView<'a> where alloc::raw_vec::RawVecInner: core::marker::Send
+impl<'a> core::marker::Sync for clipboard_history_core::StringView<'a> where alloc::raw_vec::RawVecInner: core::marker::Sync
+impl<'a> core::marker::Unpin for clipboard_history_core::StringView<'a> where &'a mut alloc::string::String: core::marker::Unpin
+impl<'a> core::marker::UnsafeUnpin for clipboard_history_core::StringView<'a> where &'a mut alloc::string::String: core::marker::UnsafeUnpin
 impl<'a> core::panic::unwind_safe::RefUnwindSafe for clipboard_history_core::StringView<'a>
 impl<'a> !core::panic::unwind_safe::UnwindSafe for clipboard_history_core::StringView<'a>
 impl<P, T> core::ops::deref::Receiver for clipboard_history_core::StringView<'a> where P: core::ops::deref::Deref<Target = T> + ?core::marker::Sized, T: ?core::marker::Sized

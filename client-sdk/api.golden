@@ -6,7 +6,9 @@ impl clipboard_history_client_sdk::api::AddRequest
 pub unsafe fn clipboard_history_client_sdk::api::AddRequest::recv<Server: std::os::fd::owned::AsFd>(Server, rustix::backend::net::send_recv::RecvFlags) -> core::result::Result<clipboard_history_core::protocol::Response<clipboard_history_core::protocol::AddResponse>, clipboard_history_client_sdk::ClientError>
 pub fn clipboard_history_client_sdk::api::AddRequest::response_add_unchecked<Server: std::os::fd::owned::AsFd, Data: std::os::fd::owned::AsFd>(Server, clipboard_history_core::protocol::RingKind, &clipboard_history_core::protocol::MimeType, Data) -> core::result::Result<clipboard_history_core::protocol::AddResponse, clipboard_history_client_sdk::ClientError>
 pub fn clipboard_history_client_sdk::api::AddRequest::send<Server: std::os::fd::owned::AsFd, Data: std::os::fd::owned::AsFd>(Server, clipboard_history_core::protocol::RingKind, &clipboard_history_core::protocol::MimeType, Data, rustix::backend::net::send_recv::SendFlags) -> core::result::Result<(), clipboard_history_client_sdk::ClientError>
+impl core::marker::Forget for clipboard_history_client_sdk::api::AddRequest
 impl core::marker::Freeze for clipboard_history_client_sdk::api::AddRequest
+impl core::marker::Move for clipboard_history_client_sdk::api::AddRequest
 impl core::marker::Send for clipboard_history_client_sdk::api::AddRequest
 impl core::marker::Sync for clipboard_history_client_sdk::api::AddRequest
 impl core::marker::Unpin for clipboard_history_client_sdk::api::AddRequest
@@ -46,7 +48,9 @@ impl clipboard_history_client_sdk::api::GarbageCollectRequest
 pub unsafe fn clipboard_history_client_sdk::api::GarbageCollectRequest::recv<Server: std::os::fd::owned::AsFd>(Server, rustix::backend::net::send_recv::RecvFlags) -> core::result::Result<clipboard_history_core::protocol::Response<clipboard_history_core::protocol::GarbageCollectResponse>, clipboard_history_client_sdk::ClientError>
 pub fn clipboard_history_client_sdk::api::GarbageCollectRequest::response<Server: std::os::fd::owned::AsFd>(Server, u64) -> core::result::Result<clipboard_history_core::protocol::GarbageCollectResponse, clipboard_history_client_sdk::ClientError>
 pub fn clipboard_history_client_sdk::api::GarbageCollectRequest::send<Server: std::os::fd::owned::AsFd>(Server, u64, rustix::backend::net::send_recv::SendFlags) -> core::result::Result<(), clipboard_history_client_sdk::ClientError>
+impl core::marker::Forget for clipboard_history_client_sdk::api::GarbageCollectRequest
 impl core::marker::Freeze for clipboard_history_client_sdk::api::GarbageCollectRequest
+impl core::marker::Move for clipboard_history_client_sdk::api::GarbageCollectRequest
 impl core::marker::Send for clipboard_history_client_sdk::api::GarbageCollectRequest
 impl core::marker::Sync for clipboard_history_client_sdk::api::GarbageCollectRequest
 impl core::marker::Unpin for clipboard_history_client_sdk::api::GarbageCollectRequest
@@ -86,7 +90,9 @@ impl clipboard_history_client_sdk::api::MoveToFrontRequest
 pub unsafe fn clipboard_history_client_sdk::api::MoveToFrontRequest::recv<Server: std::os::fd::owned::AsFd>(Server, rustix::backend::net::send_recv::RecvFlags) -> core::result::Result<clipboard_history_core::protocol::Response<clipboard_history_core::protocol::MoveToFrontResponse>, clipboard_history_client_sdk::ClientError>
 pub fn clipboard_history_client_sdk::api::MoveToFrontRequest::response<Server: std::os::fd::owned::AsFd>(Server, u64, core::option::Option<clipboard_history_core::protocol::RingKind>) -> core::result::Result<clipboard_history_core::protocol::MoveToFrontResponse, clipboard_history_client_sdk::ClientError>
 pub fn clipboard_history_client_sdk::api::MoveToFrontRequest::send<Server: std::os::fd::owned::AsFd>(Server, u64, core::option::Option<clipboard_history_core::protocol::RingKind>, rustix::backend::net::send_recv::SendFlags) -> core::result::Result<(), clipboard_history_client_sdk::ClientError>
+impl core::marker::Forget for clipboard_history_client_sdk::api::MoveToFrontRequest
 impl core::marker::Freeze for clipboard_history_client_sdk::api::MoveToFrontRequest
+impl core::marker::Move for clipboard_history_client_sdk::api::MoveToFrontRequest
 impl core::marker::Send for clipboard_history_client_sdk::api::MoveToFrontRequest
 impl core::marker::Sync for clipboard_history_client_sdk::api::MoveToFrontRequest
 impl core::marker::Unpin for clipboard_history_client_sdk::api::MoveToFrontRequest
@@ -131,7 +137,9 @@ pub fn clipboard_history_client_sdk::api::PasteCommand::clone(&self) -> Self
 impl core::fmt::Debug for clipboard_history_client_sdk::api::PasteCommand
 pub fn clipboard_history_client_sdk::api::PasteCommand::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
 impl core::marker::Copy for clipboard_history_client_sdk::api::PasteCommand
+impl core::marker::Forget for clipboard_history_client_sdk::api::PasteCommand
 impl core::marker::Freeze for clipboard_history_client_sdk::api::PasteCommand
+impl core::marker::Move for clipboard_history_client_sdk::api::PasteCommand
 impl core::marker::Send for clipboard_history_client_sdk::api::PasteCommand
 impl core::marker::Sync for clipboard_history_client_sdk::api::PasteCommand
 impl core::marker::Unpin for clipboard_history_client_sdk::api::PasteCommand
@@ -177,7 +185,9 @@ impl clipboard_history_client_sdk::api::RemoveRequest
 pub unsafe fn clipboard_history_client_sdk::api::RemoveRequest::recv<Server: std::os::fd::owned::AsFd>(Server, rustix::backend::net::send_recv::RecvFlags) -> core::result::Result<clipboard_history_core::protocol::Response<clipboard_history_core::protocol::RemoveResponse>, clipboard_history_client_sdk::ClientError>
 pub fn clipboard_history_client_sdk::api::RemoveRequest::response<Server: std::os::fd::owned::AsFd>(Server, u64) -> core::result::Result<clipboard_history_core::protocol::RemoveResponse, clipboard_history_client_sdk::ClientError>
 pub fn clipboard_history_client_sdk::api::RemoveRequest::send<Server: std::os::fd::owned::AsFd>(Server, u64, rustix::backend::net::send_recv::SendFlags) -> core::result::Result<(), clipboard_history_client_sdk::ClientError>
+impl core::marker::Forget for clipboard_history_client_sdk::api::RemoveRequest
 impl core::marker::Freeze for clipboard_history_client_sdk::api::RemoveRequest
+impl core::marker::Move for clipboard_history_client_sdk::api::RemoveRequest
 impl core::marker::Send for clipboard_history_client_sdk::api::RemoveRequest
 impl core::marker::Sync for clipboard_history_client_sdk::api::RemoveRequest
 impl core::marker::Unpin for clipboard_history_client_sdk::api::RemoveRequest
@@ -217,7 +227,9 @@ impl clipboard_history_client_sdk::api::SwapRequest
 pub unsafe fn clipboard_history_client_sdk::api::SwapRequest::recv<Server: std::os::fd::owned::AsFd>(Server, rustix::backend::net::send_recv::RecvFlags) -> core::result::Result<clipboard_history_core::protocol::Response<clipboard_history_core::protocol::SwapResponse>, clipboard_history_client_sdk::ClientError>
 pub fn clipboard_history_client_sdk::api::SwapRequest::response<Server: std::os::fd::owned::AsFd>(Server, u64, u64) -> core::result::Result<clipboard_history_core::protocol::SwapResponse, clipboard_history_client_sdk::ClientError>
 pub fn clipboard_history_client_sdk::api::SwapRequest::send<Server: std::os::fd::owned::AsFd>(Server, u64, u64, rustix::backend::net::send_recv::SendFlags) -> core::result::Result<(), clipboard_history_client_sdk::ClientError>
+impl core::marker::Forget for clipboard_history_client_sdk::api::SwapRequest
 impl core::marker::Freeze for clipboard_history_client_sdk::api::SwapRequest
+impl core::marker::Move for clipboard_history_client_sdk::api::SwapRequest
 impl core::marker::Send for clipboard_history_client_sdk::api::SwapRequest
 impl core::marker::Sync for clipboard_history_client_sdk::api::SwapRequest
 impl core::marker::Unpin for clipboard_history_client_sdk::api::SwapRequest
@@ -271,13 +283,15 @@ impl core::default::Default for clipboard_history_client_sdk::config::server::Co
 pub fn clipboard_history_client_sdk::config::server::Config::default() -> Self
 impl core::fmt::Debug for clipboard_history_client_sdk::config::server::Config
 pub fn clipboard_history_client_sdk::config::server::Config::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
-impl core::marker::Freeze for clipboard_history_client_sdk::config::server::Config
-impl core::marker::Send for clipboard_history_client_sdk::config::server::Config
-impl core::marker::Sync for clipboard_history_client_sdk::config::server::Config
-impl core::marker::Unpin for clipboard_history_client_sdk::config::server::Config
-impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::config::server::Config
-impl core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::config::server::Config
-impl core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::config::server::Config
+impl core::marker::Forget for clipboard_history_client_sdk::config::server::Config
+impl core::marker::Freeze for clipboard_history_client_sdk::config::server::Config where core::num::nonzero::NonZero<u32>: core::marker::Freeze
+impl core::marker::Move for clipboard_history_client_sdk::config::server::Config
+impl core::marker::Send for clipboard_history_client_sdk::config::server::Config where core::num::nonzero::NonZero<u32>: core::marker::Send
+impl core::marker::Sync for clipboard_history_client_sdk::config::server::Config where core::num::nonzero::NonZero<u32>: core::marker::Sync
+impl core::marker::Unpin for clipboard_history_client_sdk::config::server::Config where core::num::nonzero::NonZero<u32>: core::marker::Unpin
+impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::config::server::Config where core::num::niche_types::NonZeroU32Inner: core::marker::UnsafeUnpin
+impl core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::config::server::Config where core::num::nonzero::NonZero<u32>: core::panic::unwind_safe::RefUnwindSafe
+impl core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::config::server::Config where core::num::nonzero::NonZero<u32>: core::panic::unwind_safe::UnwindSafe
 impl<R, P> lebe::io::ReadPrimitive<R> for clipboard_history_client_sdk::config::server::Config where R: alloc::io::read::Read + lebe::io::ReadEndian<P>, P: core::default::Default
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Initialized, zerocopy::pointer::invariant::Initialized> for clipboard_history_client_sdk::config::server::Config where ST: ?core::marker::Sized, DT: ?core::marker::Sized
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Uninit, zerocopy::pointer::invariant::Uninit> for clipboard_history_client_sdk::config::server::Config where ST: ?core::marker::Sized, DT: ?core::marker::Sized
@@ -316,13 +330,15 @@ impl serde_core::ser::Serialize for clipboard_history_client_sdk::config::server
 pub fn clipboard_history_client_sdk::config::server::MaxEntries::serialize<__S>(&self, __S) -> core::result::Result<<__S as serde_core::ser::Serializer>::Ok, <__S as serde_core::ser::Serializer>::Error> where __S: serde_core::ser::Serializer
 impl<'de> serde_core::de::Deserialize<'de> for clipboard_history_client_sdk::config::server::MaxEntries
 pub fn clipboard_history_client_sdk::config::server::MaxEntries::deserialize<__D>(__D) -> core::result::Result<Self, <__D as serde_core::de::Deserializer>::Error> where __D: serde_core::de::Deserializer<'de>
-impl core::marker::Freeze for clipboard_history_client_sdk::config::server::MaxEntries
-impl core::marker::Send for clipboard_history_client_sdk::config::server::MaxEntries
-impl core::marker::Sync for clipboard_history_client_sdk::config::server::MaxEntries
-impl core::marker::Unpin for clipboard_history_client_sdk::config::server::MaxEntries
-impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::config::server::MaxEntries
-impl core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::config::server::MaxEntries
-impl core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::config::server::MaxEntries
+impl core::marker::Forget for clipboard_history_client_sdk::config::server::MaxEntries
+impl core::marker::Freeze for clipboard_history_client_sdk::config::server::MaxEntries where core::num::nonzero::NonZero<u32>: core::marker::Freeze
+impl core::marker::Move for clipboard_history_client_sdk::config::server::MaxEntries
+impl core::marker::Send for clipboard_history_client_sdk::config::server::MaxEntries where core::num::nonzero::NonZero<u32>: core::marker::Send
+impl core::marker::Sync for clipboard_history_client_sdk::config::server::MaxEntries where core::num::nonzero::NonZero<u32>: core::marker::Sync
+impl core::marker::Unpin for clipboard_history_client_sdk::config::server::MaxEntries where core::num::nonzero::NonZero<u32>: core::marker::Unpin
+impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::config::server::MaxEntries where core::num::niche_types::NonZeroU32Inner: core::marker::UnsafeUnpin
+impl core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::config::server::MaxEntries where core::num::nonzero::NonZero<u32>: core::panic::unwind_safe::RefUnwindSafe
+impl core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::config::server::MaxEntries where core::num::nonzero::NonZero<u32>: core::panic::unwind_safe::UnwindSafe
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Initialized, zerocopy::pointer::invariant::Initialized> for clipboard_history_client_sdk::config::server::MaxEntries where ST: ?core::marker::Sized, DT: ?core::marker::Sized
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Uninit, zerocopy::pointer::invariant::Uninit> for clipboard_history_client_sdk::config::server::MaxEntries where ST: ?core::marker::Sized, DT: ?core::marker::Sized
 impl<T, U> core::convert::Into<U> for clipboard_history_client_sdk::config::server::MaxEntries where U: core::convert::From<T>
@@ -363,13 +379,15 @@ impl serde_core::ser::Serialize for clipboard_history_client_sdk::config::server
 pub fn clipboard_history_client_sdk::config::server::Stable::serialize<__S>(&self, __S) -> core::result::Result<<__S as serde_core::ser::Serializer>::Ok, <__S as serde_core::ser::Serializer>::Error> where __S: serde_core::ser::Serializer
 impl<'de> serde_core::de::Deserialize<'de> for clipboard_history_client_sdk::config::server::Stable
 pub fn clipboard_history_client_sdk::config::server::Stable::deserialize<__D>(__D) -> core::result::Result<Self, <__D as serde_core::de::Deserializer>::Error> where __D: serde_core::de::Deserializer<'de>
-impl core::marker::Freeze for clipboard_history_client_sdk::config::server::Stable
-impl core::marker::Send for clipboard_history_client_sdk::config::server::Stable
-impl core::marker::Sync for clipboard_history_client_sdk::config::server::Stable
-impl core::marker::Unpin for clipboard_history_client_sdk::config::server::Stable
-impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::config::server::Stable
-impl core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::config::server::Stable
-impl core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::config::server::Stable
+impl core::marker::Forget for clipboard_history_client_sdk::config::server::Stable
+impl core::marker::Freeze for clipboard_history_client_sdk::config::server::Stable where core::num::nonzero::NonZero<u32>: core::marker::Freeze
+impl core::marker::Move for clipboard_history_client_sdk::config::server::Stable
+impl core::marker::Send for clipboard_history_client_sdk::config::server::Stable where core::num::nonzero::NonZero<u32>: core::marker::Send
+impl core::marker::Sync for clipboard_history_client_sdk::config::server::Stable where core::num::nonzero::NonZero<u32>: core::marker::Sync
+impl core::marker::Unpin for clipboard_history_client_sdk::config::server::Stable where core::num::nonzero::NonZero<u32>: core::marker::Unpin
+impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::config::server::Stable where core::num::niche_types::NonZeroU32Inner: core::marker::UnsafeUnpin
+impl core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::config::server::Stable where core::num::nonzero::NonZero<u32>: core::panic::unwind_safe::RefUnwindSafe
+impl core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::config::server::Stable where core::num::nonzero::NonZero<u32>: core::panic::unwind_safe::UnwindSafe
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Initialized, zerocopy::pointer::invariant::Initialized> for clipboard_history_client_sdk::config::server::Stable where ST: ?core::marker::Sized, DT: ?core::marker::Sized
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Uninit, zerocopy::pointer::invariant::Uninit> for clipboard_history_client_sdk::config::server::Stable where ST: ?core::marker::Sized, DT: ?core::marker::Sized
 impl<T, U> core::convert::Into<U> for clipboard_history_client_sdk::config::server::Stable where U: core::convert::From<T>
@@ -412,7 +430,9 @@ impl core::default::Default for clipboard_history_client_sdk::config::wayland::C
 pub fn clipboard_history_client_sdk::config::wayland::Config::default() -> Self
 impl core::fmt::Debug for clipboard_history_client_sdk::config::wayland::Config
 pub fn clipboard_history_client_sdk::config::wayland::Config::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
+impl core::marker::Forget for clipboard_history_client_sdk::config::wayland::Config
 impl core::marker::Freeze for clipboard_history_client_sdk::config::wayland::Config
+impl core::marker::Move for clipboard_history_client_sdk::config::wayland::Config
 impl core::marker::Send for clipboard_history_client_sdk::config::wayland::Config
 impl core::marker::Sync for clipboard_history_client_sdk::config::wayland::Config
 impl core::marker::Unpin for clipboard_history_client_sdk::config::wayland::Config
@@ -459,7 +479,9 @@ impl serde_core::ser::Serialize for clipboard_history_client_sdk::config::waylan
 pub fn clipboard_history_client_sdk::config::wayland::Stable::serialize<__S>(&self, __S) -> core::result::Result<<__S as serde_core::ser::Serializer>::Ok, <__S as serde_core::ser::Serializer>::Error> where __S: serde_core::ser::Serializer
 impl<'de> serde_core::de::Deserialize<'de> for clipboard_history_client_sdk::config::wayland::Stable
 pub fn clipboard_history_client_sdk::config::wayland::Stable::deserialize<__D>(__D) -> core::result::Result<Self, <__D as serde_core::de::Deserializer>::Error> where __D: serde_core::de::Deserializer<'de>
+impl core::marker::Forget for clipboard_history_client_sdk::config::wayland::Stable
 impl core::marker::Freeze for clipboard_history_client_sdk::config::wayland::Stable
+impl core::marker::Move for clipboard_history_client_sdk::config::wayland::Stable
 impl core::marker::Send for clipboard_history_client_sdk::config::wayland::Stable
 impl core::marker::Sync for clipboard_history_client_sdk::config::wayland::Stable
 impl core::marker::Unpin for clipboard_history_client_sdk::config::wayland::Stable
@@ -508,7 +530,9 @@ impl core::default::Default for clipboard_history_client_sdk::config::x11::Confi
 pub fn clipboard_history_client_sdk::config::x11::Config::default() -> Self
 impl core::fmt::Debug for clipboard_history_client_sdk::config::x11::Config
 pub fn clipboard_history_client_sdk::config::x11::Config::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
+impl core::marker::Forget for clipboard_history_client_sdk::config::x11::Config
 impl core::marker::Freeze for clipboard_history_client_sdk::config::x11::Config
+impl core::marker::Move for clipboard_history_client_sdk::config::x11::Config
 impl core::marker::Send for clipboard_history_client_sdk::config::x11::Config
 impl core::marker::Sync for clipboard_history_client_sdk::config::x11::Config
 impl core::marker::Unpin for clipboard_history_client_sdk::config::x11::Config
@@ -555,7 +579,9 @@ impl serde_core::ser::Serialize for clipboard_history_client_sdk::config::x11::S
 pub fn clipboard_history_client_sdk::config::x11::Stable::serialize<__S>(&self, __S) -> core::result::Result<<__S as serde_core::ser::Serializer>::Ok, <__S as serde_core::ser::Serializer>::Error> where __S: serde_core::ser::Serializer
 impl<'de> serde_core::de::Deserialize<'de> for clipboard_history_client_sdk::config::x11::Stable
 pub fn clipboard_history_client_sdk::config::x11::Stable::deserialize<__D>(__D) -> core::result::Result<Self, <__D as serde_core::de::Deserializer>::Error> where __D: serde_core::de::Deserializer<'de>
+impl core::marker::Forget for clipboard_history_client_sdk::config::x11::Stable
 impl core::marker::Freeze for clipboard_history_client_sdk::config::x11::Stable
+impl core::marker::Move for clipboard_history_client_sdk::config::x11::Stable
 impl core::marker::Send for clipboard_history_client_sdk::config::x11::Stable
 impl core::marker::Sync for clipboard_history_client_sdk::config::x11::Stable
 impl core::marker::Unpin for clipboard_history_client_sdk::config::x11::Stable
@@ -598,13 +624,15 @@ impl clipboard_history_client_sdk::duplicate_detection::DuplicateDetector
 pub fn clipboard_history_client_sdk::duplicate_detection::DuplicateDetector::add_entry(&mut self, &clipboard_history_client_sdk::Entry, &clipboard_history_client_sdk::DatabaseReader, &mut clipboard_history_client_sdk::EntryReader) -> core::result::Result<core::option::Option<u64>, clipboard_history_core::Error>
 impl core::default::Default for clipboard_history_client_sdk::duplicate_detection::DuplicateDetector
 pub fn clipboard_history_client_sdk::duplicate_detection::DuplicateDetector::default() -> Self
-impl core::marker::Freeze for clipboard_history_client_sdk::duplicate_detection::DuplicateDetector
-impl core::marker::Send for clipboard_history_client_sdk::duplicate_detection::DuplicateDetector
-impl core::marker::Sync for clipboard_history_client_sdk::duplicate_detection::DuplicateDetector
-impl core::marker::Unpin for clipboard_history_client_sdk::duplicate_detection::DuplicateDetector
-impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::duplicate_detection::DuplicateDetector
+impl core::marker::Forget for clipboard_history_client_sdk::duplicate_detection::DuplicateDetector
+impl core::marker::Freeze for clipboard_history_client_sdk::duplicate_detection::DuplicateDetector where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::marker::PhantomData<(alloc::collections::btree::node::marker::Owned, alloc::collections::btree::node::marker::LeafOrInternal)>: core::marker::Freeze, core::marker::PhantomData<alloc::boxed::Box<(u32, smallvec::SmallVec<clipboard_history_core::views::RingAndIndex, 4>)>>: core::marker::Freeze
+impl core::marker::Move for clipboard_history_client_sdk::duplicate_detection::DuplicateDetector
+impl core::marker::Send for clipboard_history_client_sdk::duplicate_detection::DuplicateDetector where alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Owned, u32, smallvec::SmallVec<clipboard_history_core::views::RingAndIndex, 4>, alloc::collections::btree::node::marker::LeafOrInternal>: core::marker::Send, alloc::boxed::BoxRaw<(u32, smallvec::SmallVec<clipboard_history_core::views::RingAndIndex, 4>)>: core::marker::Send
+impl core::marker::Sync for clipboard_history_client_sdk::duplicate_detection::DuplicateDetector where alloc::collections::btree::node::NodeRef<alloc::collections::btree::node::marker::Owned, u32, smallvec::SmallVec<clipboard_history_core::views::RingAndIndex, 4>, alloc::collections::btree::node::marker::LeafOrInternal>: core::marker::Sync, alloc::boxed::BoxRaw<(u32, smallvec::SmallVec<clipboard_history_core::views::RingAndIndex, 4>)>: core::marker::Sync
+impl core::marker::Unpin for clipboard_history_client_sdk::duplicate_detection::DuplicateDetector where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Unpin, alloc::boxed::Box<(u32, smallvec::SmallVec<clipboard_history_core::views::RingAndIndex, 4>)>: core::marker::Unpin
+impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::duplicate_detection::DuplicateDetector where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::marker::PhantomData<(alloc::collections::btree::node::marker::Owned, alloc::collections::btree::node::marker::LeafOrInternal)>: core::marker::UnsafeUnpin, core::marker::PhantomData<alloc::boxed::Box<(u32, smallvec::SmallVec<clipboard_history_core::views::RingAndIndex, 4>)>>: core::marker::UnsafeUnpin
 impl core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::duplicate_detection::DuplicateDetector
-impl core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::duplicate_detection::DuplicateDetector
+impl core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::duplicate_detection::DuplicateDetector where alloc::collections::btree::map::BTreeMap<u32, smallvec::SmallVec<clipboard_history_core::views::RingAndIndex, 4>>: core::panic::unwind_safe::UnwindSafe
 impl<R, P> lebe::io::ReadPrimitive<R> for clipboard_history_client_sdk::duplicate_detection::DuplicateDetector where R: alloc::io::read::Read + lebe::io::ReadEndian<P>, P: core::default::Default
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Initialized, zerocopy::pointer::invariant::Initialized> for clipboard_history_client_sdk::duplicate_detection::DuplicateDetector where ST: ?core::marker::Sized, DT: ?core::marker::Sized
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Uninit, zerocopy::pointer::invariant::Uninit> for clipboard_history_client_sdk::duplicate_detection::DuplicateDetector where ST: ?core::marker::Sized, DT: ?core::marker::Sized
@@ -646,7 +674,9 @@ pub fn clipboard_history_client_sdk::search::EntryLocation::clone(&self) -> Self
 impl core::fmt::Debug for clipboard_history_client_sdk::search::EntryLocation
 pub fn clipboard_history_client_sdk::search::EntryLocation::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
 impl core::marker::Copy for clipboard_history_client_sdk::search::EntryLocation
+impl core::marker::Forget for clipboard_history_client_sdk::search::EntryLocation
 impl core::marker::Freeze for clipboard_history_client_sdk::search::EntryLocation
+impl core::marker::Move for clipboard_history_client_sdk::search::EntryLocation
 impl core::marker::Send for clipboard_history_client_sdk::search::EntryLocation
 impl core::marker::Sync for clipboard_history_client_sdk::search::EntryLocation
 impl core::marker::Unpin for clipboard_history_client_sdk::search::EntryLocation
@@ -696,13 +726,15 @@ impl<'a> core::clone::Clone for clipboard_history_client_sdk::search::Query<'a>
 pub fn clipboard_history_client_sdk::search::Query<'a>::clone(&self) -> Self
 impl<'a> core::fmt::Debug for clipboard_history_client_sdk::search::Query<'a>
 pub fn clipboard_history_client_sdk::search::Query<'a>::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
-impl<'a> core::marker::Freeze for clipboard_history_client_sdk::search::Query<'a>
-impl<'a> core::marker::Send for clipboard_history_client_sdk::search::Query<'a>
-impl<'a> core::marker::Sync for clipboard_history_client_sdk::search::Query<'a>
-impl<'a> core::marker::Unpin for clipboard_history_client_sdk::search::Query<'a>
-impl<'a> core::marker::UnsafeUnpin for clipboard_history_client_sdk::search::Query<'a>
-impl<'a> core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::search::Query<'a>
-impl<'a> core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::search::Query<'a>
+impl<'a> core::marker::Forget for clipboard_history_client_sdk::search::Query<'a>
+impl<'a> core::marker::Freeze for clipboard_history_client_sdk::search::Query<'a> where &'a [u8]: core::marker::Freeze, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::marker::PhantomData<u8>: core::marker::Freeze, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::marker::PhantomData<alloc::rcs::arc::ArcInner<regex_automata::meta::regex::RegexI>>: core::marker::Freeze, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::marker::PhantomData<regex_automata::util::pool::inner::Pool<regex_automata::meta::regex::Cache, alloc::boxed::Box<(dyn core::ops::function::Fn() -> regex_automata::meta::regex::Cache + core::marker::Sync + core::marker::Send + core::panic::unwind_safe::RefUnwindSafe + core::panic::unwind_safe::UnwindSafe)>>>: core::marker::Freeze, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::marker::PhantomData<alloc::rcs::arc::ArcInner<str>>: core::marker::Freeze
+impl<'a> core::marker::Move for clipboard_history_client_sdk::search::Query<'a>
+impl<'a> core::marker::Send for clipboard_history_client_sdk::search::Query<'a> where &'a [u8]: core::marker::Send, alloc::raw_vec::RawVecInner: core::marker::Send, alloc::rcs::arc::Arc<regex_automata::meta::regex::RegexI>: core::marker::Send, alloc::boxed::BoxRaw<regex_automata::util::pool::inner::Pool<regex_automata::meta::regex::Cache, alloc::boxed::Box<(dyn core::ops::function::Fn() -> regex_automata::meta::regex::Cache + core::marker::Sync + core::marker::Send + core::panic::unwind_safe::RefUnwindSafe + core::panic::unwind_safe::UnwindSafe)>>>: core::marker::Send, alloc::rcs::arc::Arc<str>: core::marker::Send
+impl<'a> core::marker::Sync for clipboard_history_client_sdk::search::Query<'a> where alloc::raw_vec::RawVecInner: core::marker::Sync, alloc::rcs::arc::Arc<regex_automata::meta::regex::RegexI>: core::marker::Sync, alloc::boxed::BoxRaw<regex_automata::util::pool::inner::Pool<regex_automata::meta::regex::Cache, alloc::boxed::Box<(dyn core::ops::function::Fn() -> regex_automata::meta::regex::Cache + core::marker::Sync + core::marker::Send + core::panic::unwind_safe::RefUnwindSafe + core::panic::unwind_safe::UnwindSafe)>>>: core::marker::Sync, alloc::rcs::arc::Arc<str>: core::marker::Sync
+impl<'a> core::marker::Unpin for clipboard_history_client_sdk::search::Query<'a> where &'a [u8]: core::marker::Unpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Unpin, alloc::rcs::arc::Arc<regex_automata::meta::regex::RegexI>: core::marker::Unpin, alloc::boxed::Box<regex_automata::util::pool::inner::Pool<regex_automata::meta::regex::Cache, alloc::boxed::Box<(dyn core::ops::function::Fn() -> regex_automata::meta::regex::Cache + core::marker::Sync + core::marker::Send + core::panic::unwind_safe::RefUnwindSafe + core::panic::unwind_safe::UnwindSafe)>>>: core::marker::Unpin, alloc::rcs::arc::Arc<str>: core::marker::Unpin
+impl<'a> core::marker::UnsafeUnpin for clipboard_history_client_sdk::search::Query<'a> where &'a [u8]: core::marker::UnsafeUnpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::marker::PhantomData<u8>: core::marker::UnsafeUnpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::marker::PhantomData<alloc::rcs::arc::ArcInner<regex_automata::meta::regex::RegexI>>: core::marker::UnsafeUnpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::marker::PhantomData<regex_automata::util::pool::inner::Pool<regex_automata::meta::regex::Cache, alloc::boxed::Box<(dyn core::ops::function::Fn() -> regex_automata::meta::regex::Cache + core::marker::Sync + core::marker::Send + core::panic::unwind_safe::RefUnwindSafe + core::panic::unwind_safe::UnwindSafe)>>>: core::marker::UnsafeUnpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::marker::PhantomData<alloc::rcs::arc::ArcInner<str>>: core::marker::UnsafeUnpin
+impl<'a> core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::search::Query<'a> where core::sync::atomic::Atomic<usize>: core::panic::unwind_safe::RefUnwindSafe, regex_automata::util::pool::inner::Pool<regex_automata::meta::regex::Cache, alloc::boxed::Box<(dyn core::ops::function::Fn() -> regex_automata::meta::regex::Cache + core::marker::Sync + core::marker::Send + core::panic::unwind_safe::RefUnwindSafe + core::panic::unwind_safe::UnwindSafe)>>: core::panic::unwind_safe::RefUnwindSafe
+impl<'a> core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::search::Query<'a> where &'a [u8]: core::panic::unwind_safe::UnwindSafe, alloc::raw_vec::RawVecInner: core::panic::unwind_safe::UnwindSafe, alloc::rcs::arc::Arc<regex_automata::meta::regex::RegexI>: core::panic::unwind_safe::UnwindSafe, alloc::boxed::BoxRaw<regex_automata::util::pool::inner::Pool<regex_automata::meta::regex::Cache, alloc::boxed::Box<(dyn core::ops::function::Fn() -> regex_automata::meta::regex::Cache + core::marker::Sync + core::marker::Send + core::panic::unwind_safe::RefUnwindSafe + core::panic::unwind_safe::UnwindSafe)>>>: core::panic::unwind_safe::UnwindSafe, alloc::rcs::arc::Arc<str>: core::panic::unwind_safe::UnwindSafe
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Initialized, zerocopy::pointer::invariant::Initialized> for clipboard_history_client_sdk::search::Query<'a> where ST: ?core::marker::Sized, DT: ?core::marker::Sized
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Uninit, zerocopy::pointer::invariant::Uninit> for clipboard_history_client_sdk::search::Query<'a> where ST: ?core::marker::Sized, DT: ?core::marker::Sized
 impl<T, U> core::convert::Into<U> for clipboard_history_client_sdk::search::Query<'a> where U: core::convert::From<T>
@@ -747,13 +779,15 @@ impl core::fmt::Debug for clipboard_history_client_sdk::search::CancellationToke
 pub fn clipboard_history_client_sdk::search::CancellationTokenSink::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
 impl core::ops::drop::Drop for clipboard_history_client_sdk::search::CancellationTokenSink
 pub fn clipboard_history_client_sdk::search::CancellationTokenSink::drop(&mut self)
-impl core::marker::Freeze for clipboard_history_client_sdk::search::CancellationTokenSink
-impl core::marker::Send for clipboard_history_client_sdk::search::CancellationTokenSink
-impl core::marker::Sync for clipboard_history_client_sdk::search::CancellationTokenSink
-impl core::marker::Unpin for clipboard_history_client_sdk::search::CancellationTokenSink
-impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::search::CancellationTokenSink
-impl core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::search::CancellationTokenSink
-impl core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::search::CancellationTokenSink
+impl core::marker::Forget for clipboard_history_client_sdk::search::CancellationTokenSink
+impl core::marker::Freeze for clipboard_history_client_sdk::search::CancellationTokenSink where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::marker::PhantomData<alloc::rcs::arc::ArcInner<CancellationToken>>: core::marker::Freeze
+impl core::marker::Move for clipboard_history_client_sdk::search::CancellationTokenSink
+impl core::marker::Send for clipboard_history_client_sdk::search::CancellationTokenSink where alloc::rcs::arc::Arc<CancellationToken>: core::marker::Send
+impl core::marker::Sync for clipboard_history_client_sdk::search::CancellationTokenSink where alloc::rcs::arc::Arc<CancellationToken>: core::marker::Sync
+impl core::marker::Unpin for clipboard_history_client_sdk::search::CancellationTokenSink where alloc::rcs::arc::Arc<CancellationToken>: core::marker::Unpin
+impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::search::CancellationTokenSink where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::marker::PhantomData<alloc::rcs::arc::ArcInner<CancellationToken>>: core::marker::UnsafeUnpin
+impl core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::search::CancellationTokenSink where core::sync::atomic::Atomic<usize>: core::panic::unwind_safe::RefUnwindSafe, core::sync::atomic::Atomic<bool>: core::panic::unwind_safe::RefUnwindSafe, core::sync::atomic::Atomic<u8>: core::panic::unwind_safe::RefUnwindSafe
+impl core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::search::CancellationTokenSink where alloc::rcs::arc::Arc<CancellationToken>: core::panic::unwind_safe::UnwindSafe
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Initialized, zerocopy::pointer::invariant::Initialized> for clipboard_history_client_sdk::search::CancellationTokenSink where ST: ?core::marker::Sized, DT: ?core::marker::Sized
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Uninit, zerocopy::pointer::invariant::Uninit> for clipboard_history_client_sdk::search::CancellationTokenSink where ST: ?core::marker::Sized, DT: ?core::marker::Sized
 impl<T, U> core::convert::Into<U> for clipboard_history_client_sdk::search::CancellationTokenSink where U: core::convert::From<T>
@@ -796,13 +830,15 @@ impl core::clone::Clone for clipboard_history_client_sdk::search::CancellationTo
 pub fn clipboard_history_client_sdk::search::CancellationTokenSource::clone(&self) -> Self
 impl core::fmt::Debug for clipboard_history_client_sdk::search::CancellationTokenSource
 pub fn clipboard_history_client_sdk::search::CancellationTokenSource::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
-impl core::marker::Freeze for clipboard_history_client_sdk::search::CancellationTokenSource
-impl core::marker::Send for clipboard_history_client_sdk::search::CancellationTokenSource
-impl core::marker::Sync for clipboard_history_client_sdk::search::CancellationTokenSource
-impl core::marker::Unpin for clipboard_history_client_sdk::search::CancellationTokenSource
-impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::search::CancellationTokenSource
-impl core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::search::CancellationTokenSource
-impl core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::search::CancellationTokenSource
+impl core::marker::Forget for clipboard_history_client_sdk::search::CancellationTokenSource
+impl core::marker::Freeze for clipboard_history_client_sdk::search::CancellationTokenSource where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::marker::PhantomData<alloc::rcs::arc::ArcInner<CancellationToken>>: core::marker::Freeze
+impl core::marker::Move for clipboard_history_client_sdk::search::CancellationTokenSource
+impl core::marker::Send for clipboard_history_client_sdk::search::CancellationTokenSource where alloc::rcs::arc::Arc<CancellationToken>: core::marker::Send
+impl core::marker::Sync for clipboard_history_client_sdk::search::CancellationTokenSource where alloc::rcs::arc::Arc<CancellationToken>: core::marker::Sync
+impl core::marker::Unpin for clipboard_history_client_sdk::search::CancellationTokenSource where alloc::rcs::arc::Arc<CancellationToken>: core::marker::Unpin
+impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::search::CancellationTokenSource where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::marker::PhantomData<alloc::rcs::arc::ArcInner<CancellationToken>>: core::marker::UnsafeUnpin
+impl core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::search::CancellationTokenSource where core::sync::atomic::Atomic<usize>: core::panic::unwind_safe::RefUnwindSafe, core::sync::atomic::Atomic<bool>: core::panic::unwind_safe::RefUnwindSafe, core::sync::atomic::Atomic<u8>: core::panic::unwind_safe::RefUnwindSafe
+impl core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::search::CancellationTokenSource where alloc::rcs::arc::Arc<CancellationToken>: core::panic::unwind_safe::UnwindSafe
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Initialized, zerocopy::pointer::invariant::Initialized> for clipboard_history_client_sdk::search::CancellationTokenSource where ST: ?core::marker::Sized, DT: ?core::marker::Sized
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Uninit, zerocopy::pointer::invariant::Uninit> for clipboard_history_client_sdk::search::CancellationTokenSource where ST: ?core::marker::Sized, DT: ?core::marker::Sized
 impl<T, U> core::convert::Into<U> for clipboard_history_client_sdk::search::CancellationTokenSource where U: core::convert::From<T>
@@ -845,13 +881,15 @@ impl core::clone::Clone for clipboard_history_client_sdk::search::CaselessQuery
 pub fn clipboard_history_client_sdk::search::CaselessQuery::clone(&self) -> Self
 impl core::fmt::Debug for clipboard_history_client_sdk::search::CaselessQuery
 pub fn clipboard_history_client_sdk::search::CaselessQuery::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
-impl core::marker::Freeze for clipboard_history_client_sdk::search::CaselessQuery
-impl core::marker::Send for clipboard_history_client_sdk::search::CaselessQuery
-impl core::marker::Sync for clipboard_history_client_sdk::search::CaselessQuery
-impl core::marker::Unpin for clipboard_history_client_sdk::search::CaselessQuery
-impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::search::CaselessQuery
+impl core::marker::Forget for clipboard_history_client_sdk::search::CaselessQuery
+impl core::marker::Freeze for clipboard_history_client_sdk::search::CaselessQuery where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::marker::PhantomData<u8>: core::marker::Freeze
+impl core::marker::Move for clipboard_history_client_sdk::search::CaselessQuery
+impl core::marker::Send for clipboard_history_client_sdk::search::CaselessQuery where alloc::raw_vec::RawVecInner: core::marker::Send
+impl core::marker::Sync for clipboard_history_client_sdk::search::CaselessQuery where alloc::raw_vec::RawVecInner: core::marker::Sync
+impl core::marker::Unpin for clipboard_history_client_sdk::search::CaselessQuery where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Unpin
+impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::search::CaselessQuery where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::marker::PhantomData<u8>: core::marker::UnsafeUnpin
 impl core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::search::CaselessQuery
-impl core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::search::CaselessQuery
+impl core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::search::CaselessQuery where alloc::raw_vec::RawVecInner: core::panic::unwind_safe::UnwindSafe
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Initialized, zerocopy::pointer::invariant::Initialized> for clipboard_history_client_sdk::search::CaselessQuery where ST: ?core::marker::Sized, DT: ?core::marker::Sized
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Uninit, zerocopy::pointer::invariant::Uninit> for clipboard_history_client_sdk::search::CaselessQuery where ST: ?core::marker::Sized, DT: ?core::marker::Sized
 impl<T, U> core::convert::Into<U> for clipboard_history_client_sdk::search::CaselessQuery where U: core::convert::From<T>
@@ -890,11 +928,13 @@ pub struct clipboard_history_client_sdk::search::QueryIter<const N: usize>
 impl<const N: usize> core::iter::traits::iterator::Iterator for clipboard_history_client_sdk::search::QueryIter<N>
 pub type clipboard_history_client_sdk::search::QueryIter<N>::Item = core::result::Result<clipboard_history_client_sdk::search::QueryResult, clipboard_history_core::Error>
 pub fn clipboard_history_client_sdk::search::QueryIter<N>::next(&mut self) -> core::option::Option<Self::Item>
-impl<const N: usize> core::marker::Freeze for clipboard_history_client_sdk::search::QueryIter<N> where crossbeam_channel::channel::Receiver<arrayvec::arrayvec::ArrayVec<core::result::Result<clipboard_history_client_sdk::search::QueryResult, clipboard_history_core::Error>, N>>: core::marker::Freeze, arrayvec::arrayvec::ArrayVec<core::result::Result<clipboard_history_client_sdk::search::QueryResult, clipboard_history_core::Error>, N>: core::marker::Freeze
-impl<const N: usize> core::marker::Send for clipboard_history_client_sdk::search::QueryIter<N> where crossbeam_channel::channel::Receiver<arrayvec::arrayvec::ArrayVec<core::result::Result<clipboard_history_client_sdk::search::QueryResult, clipboard_history_core::Error>, N>>: core::marker::Send, arrayvec::arrayvec::ArrayVec<core::result::Result<clipboard_history_client_sdk::search::QueryResult, clipboard_history_core::Error>, N>: core::marker::Send
-impl<const N: usize> core::marker::Sync for clipboard_history_client_sdk::search::QueryIter<N> where crossbeam_channel::channel::Receiver<arrayvec::arrayvec::ArrayVec<core::result::Result<clipboard_history_client_sdk::search::QueryResult, clipboard_history_core::Error>, N>>: core::marker::Sync, arrayvec::arrayvec::ArrayVec<core::result::Result<clipboard_history_client_sdk::search::QueryResult, clipboard_history_core::Error>, N>: core::marker::Sync
-impl<const N: usize> core::marker::Unpin for clipboard_history_client_sdk::search::QueryIter<N> where crossbeam_channel::channel::Receiver<arrayvec::arrayvec::ArrayVec<core::result::Result<clipboard_history_client_sdk::search::QueryResult, clipboard_history_core::Error>, N>>: core::marker::Unpin, arrayvec::arrayvec::ArrayVec<core::result::Result<clipboard_history_client_sdk::search::QueryResult, clipboard_history_core::Error>, N>: core::marker::Unpin
-impl<const N: usize> core::marker::UnsafeUnpin for clipboard_history_client_sdk::search::QueryIter<N> where crossbeam_channel::channel::Receiver<arrayvec::arrayvec::ArrayVec<core::result::Result<clipboard_history_client_sdk::search::QueryResult, clipboard_history_core::Error>, N>>: core::marker::UnsafeUnpin, arrayvec::arrayvec::ArrayVec<core::result::Result<clipboard_history_client_sdk::search::QueryResult, clipboard_history_core::Error>, N>: core::marker::UnsafeUnpin
+impl<const N: usize> core::marker::Forget for clipboard_history_client_sdk::search::QueryIter<N>
+impl<const N: usize> core::marker::Freeze for clipboard_history_client_sdk::search::QueryIter<N> where *mut crossbeam_channel::counter::Counter<crossbeam_channel::flavors::array::Channel<arrayvec::arrayvec::ArrayVec<core::result::Result<clipboard_history_client_sdk::search::QueryResult, clipboard_history_core::Error>, N>>>: core::marker::Freeze, *mut crossbeam_channel::counter::Counter<crossbeam_channel::flavors::list::Channel<arrayvec::arrayvec::ArrayVec<core::result::Result<clipboard_history_client_sdk::search::QueryResult, clipboard_history_core::Error>, N>>>: core::marker::Freeze, *mut crossbeam_channel::counter::Counter<crossbeam_channel::flavors::zero::Channel<arrayvec::arrayvec::ArrayVec<core::result::Result<clipboard_history_client_sdk::search::QueryResult, clipboard_history_core::Error>, N>>>: core::marker::Freeze, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::marker::PhantomData<alloc::rcs::arc::ArcInner<crossbeam_channel::flavors::at::Channel>>: core::marker::Freeze, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::marker::PhantomData<alloc::rcs::arc::ArcInner<crossbeam_channel::flavors::tick::Channel>>: core::marker::Freeze, core::marker::PhantomData<arrayvec::arrayvec::ArrayVec<core::result::Result<clipboard_history_client_sdk::search::QueryResult, clipboard_history_core::Error>, N>>: core::marker::Freeze, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::marker::PhantomData<core::io::error::ErrorData<core::io::error::CustomOwner>>: core::marker::Freeze, &'static str: core::marker::Freeze, alloc::string::String: core::marker::Freeze
+impl<const N: usize> core::marker::Move for clipboard_history_client_sdk::search::QueryIter<N>
+impl<const N: usize> core::marker::Send for clipboard_history_client_sdk::search::QueryIter<N> where crossbeam_channel::channel::Receiver<arrayvec::arrayvec::ArrayVec<core::result::Result<clipboard_history_client_sdk::search::QueryResult, clipboard_history_core::Error>, N>>: core::marker::Send, core::io::error::repr::Repr: core::marker::Send, &'static str: core::marker::Send, alloc::string::String: core::marker::Send
+impl<const N: usize> core::marker::Sync for clipboard_history_client_sdk::search::QueryIter<N> where crossbeam_channel::channel::Receiver<arrayvec::arrayvec::ArrayVec<core::result::Result<clipboard_history_client_sdk::search::QueryResult, clipboard_history_core::Error>, N>>: core::marker::Sync, core::io::error::repr::Repr: core::marker::Sync, alloc::string::String: core::marker::Sync
+impl<const N: usize> core::marker::Unpin for clipboard_history_client_sdk::search::QueryIter<N> where *mut crossbeam_channel::counter::Counter<crossbeam_channel::flavors::array::Channel<arrayvec::arrayvec::ArrayVec<core::result::Result<clipboard_history_client_sdk::search::QueryResult, clipboard_history_core::Error>, N>>>: core::marker::Unpin, *mut crossbeam_channel::counter::Counter<crossbeam_channel::flavors::list::Channel<arrayvec::arrayvec::ArrayVec<core::result::Result<clipboard_history_client_sdk::search::QueryResult, clipboard_history_core::Error>, N>>>: core::marker::Unpin, *mut crossbeam_channel::counter::Counter<crossbeam_channel::flavors::zero::Channel<arrayvec::arrayvec::ArrayVec<core::result::Result<clipboard_history_client_sdk::search::QueryResult, clipboard_history_core::Error>, N>>>: core::marker::Unpin, alloc::rcs::arc::Arc<crossbeam_channel::flavors::at::Channel>: core::marker::Unpin, alloc::rcs::arc::Arc<crossbeam_channel::flavors::tick::Channel>: core::marker::Unpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Unpin, &'static core::io::error::SimpleMessage: core::marker::Unpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Unpin, &'static str: core::marker::Unpin, alloc::string::String: core::marker::Unpin
+impl<const N: usize> core::marker::UnsafeUnpin for clipboard_history_client_sdk::search::QueryIter<N> where *mut crossbeam_channel::counter::Counter<crossbeam_channel::flavors::array::Channel<arrayvec::arrayvec::ArrayVec<core::result::Result<clipboard_history_client_sdk::search::QueryResult, clipboard_history_core::Error>, N>>>: core::marker::UnsafeUnpin, *mut crossbeam_channel::counter::Counter<crossbeam_channel::flavors::list::Channel<arrayvec::arrayvec::ArrayVec<core::result::Result<clipboard_history_client_sdk::search::QueryResult, clipboard_history_core::Error>, N>>>: core::marker::UnsafeUnpin, *mut crossbeam_channel::counter::Counter<crossbeam_channel::flavors::zero::Channel<arrayvec::arrayvec::ArrayVec<core::result::Result<clipboard_history_client_sdk::search::QueryResult, clipboard_history_core::Error>, N>>>: core::marker::UnsafeUnpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::marker::PhantomData<alloc::rcs::arc::ArcInner<crossbeam_channel::flavors::at::Channel>>: core::marker::UnsafeUnpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::marker::PhantomData<alloc::rcs::arc::ArcInner<crossbeam_channel::flavors::tick::Channel>>: core::marker::UnsafeUnpin, core::marker::PhantomData<arrayvec::arrayvec::ArrayVec<core::result::Result<clipboard_history_client_sdk::search::QueryResult, clipboard_history_core::Error>, N>>: core::marker::UnsafeUnpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::marker::PhantomData<core::io::error::ErrorData<core::io::error::CustomOwner>>: core::marker::UnsafeUnpin, &'static str: core::marker::UnsafeUnpin, alloc::string::String: core::marker::UnsafeUnpin
 impl<const N: usize> !core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::search::QueryIter<N>
 impl<const N: usize> !core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::search::QueryIter<N>
 impl<I> core::iter::traits::collect::IntoIterator for clipboard_history_client_sdk::search::QueryIter<N> where I: core::iter::traits::iterator::Iterator
@@ -941,7 +981,9 @@ pub fn clipboard_history_client_sdk::search::QueryResult::clone(&self) -> Self
 impl core::fmt::Debug for clipboard_history_client_sdk::search::QueryResult
 pub fn clipboard_history_client_sdk::search::QueryResult::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
 impl core::marker::Copy for clipboard_history_client_sdk::search::QueryResult
+impl core::marker::Forget for clipboard_history_client_sdk::search::QueryResult
 impl core::marker::Freeze for clipboard_history_client_sdk::search::QueryResult
+impl core::marker::Move for clipboard_history_client_sdk::search::QueryResult
 impl core::marker::Send for clipboard_history_client_sdk::search::QueryResult
 impl core::marker::Sync for clipboard_history_client_sdk::search::QueryResult
 impl core::marker::Unpin for clipboard_history_client_sdk::search::QueryResult
@@ -1001,13 +1043,15 @@ pub clipboard_history_client_sdk::ui_actor::Command::Search::token: clipboard_hi
 pub clipboard_history_client_sdk::ui_actor::Command::Unfavorite(u64)
 impl core::fmt::Debug for clipboard_history_client_sdk::ui_actor::Command
 pub fn clipboard_history_client_sdk::ui_actor::Command::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
-impl core::marker::Freeze for clipboard_history_client_sdk::ui_actor::Command
-impl core::marker::Send for clipboard_history_client_sdk::ui_actor::Command
-impl core::marker::Sync for clipboard_history_client_sdk::ui_actor::Command
-impl core::marker::Unpin for clipboard_history_client_sdk::ui_actor::Command
-impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::ui_actor::Command
-impl core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::ui_actor::Command
-impl core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::ui_actor::Command
+impl core::marker::Forget for clipboard_history_client_sdk::ui_actor::Command
+impl core::marker::Freeze for clipboard_history_client_sdk::ui_actor::Command where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::marker::PhantomData<str>: core::marker::Freeze, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::marker::PhantomData<alloc::rcs::arc::ArcInner<CancellationToken>>: core::marker::Freeze
+impl core::marker::Move for clipboard_history_client_sdk::ui_actor::Command
+impl core::marker::Send for clipboard_history_client_sdk::ui_actor::Command where alloc::boxed::BoxRaw<str>: core::marker::Send, alloc::rcs::arc::Arc<CancellationToken>: core::marker::Send
+impl core::marker::Sync for clipboard_history_client_sdk::ui_actor::Command where alloc::boxed::BoxRaw<str>: core::marker::Sync, alloc::rcs::arc::Arc<CancellationToken>: core::marker::Sync
+impl core::marker::Unpin for clipboard_history_client_sdk::ui_actor::Command where alloc::boxed::Box<str>: core::marker::Unpin, alloc::rcs::arc::Arc<CancellationToken>: core::marker::Unpin
+impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::ui_actor::Command where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::marker::PhantomData<str>: core::marker::UnsafeUnpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::marker::PhantomData<alloc::rcs::arc::ArcInner<CancellationToken>>: core::marker::UnsafeUnpin
+impl core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::ui_actor::Command where core::sync::atomic::Atomic<usize>: core::panic::unwind_safe::RefUnwindSafe, core::sync::atomic::Atomic<bool>: core::panic::unwind_safe::RefUnwindSafe, core::sync::atomic::Atomic<u8>: core::panic::unwind_safe::RefUnwindSafe
+impl core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::ui_actor::Command where alloc::boxed::BoxRaw<str>: core::panic::unwind_safe::UnwindSafe, alloc::rcs::arc::Arc<CancellationToken>: core::panic::unwind_safe::UnwindSafe
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Initialized, zerocopy::pointer::invariant::Initialized> for clipboard_history_client_sdk::ui_actor::Command where ST: ?core::marker::Sized, DT: ?core::marker::Sized
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Uninit, zerocopy::pointer::invariant::Uninit> for clipboard_history_client_sdk::ui_actor::Command where ST: ?core::marker::Sized, DT: ?core::marker::Sized
 impl<T, U> core::convert::Into<U> for clipboard_history_client_sdk::ui_actor::Command where U: core::convert::From<T>
@@ -1060,11 +1104,13 @@ impl core::fmt::Debug for clipboard_history_client_sdk::ui_actor::CommandError
 pub fn clipboard_history_client_sdk::ui_actor::CommandError::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
 impl core::fmt::Display for clipboard_history_client_sdk::ui_actor::CommandError
 pub fn clipboard_history_client_sdk::ui_actor::CommandError::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
-impl core::marker::Freeze for clipboard_history_client_sdk::ui_actor::CommandError
-impl core::marker::Send for clipboard_history_client_sdk::ui_actor::CommandError
-impl core::marker::Sync for clipboard_history_client_sdk::ui_actor::CommandError
-impl core::marker::Unpin for clipboard_history_client_sdk::ui_actor::CommandError
-impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::ui_actor::CommandError
+impl core::marker::Forget for clipboard_history_client_sdk::ui_actor::CommandError
+impl core::marker::Freeze for clipboard_history_client_sdk::ui_actor::CommandError where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::marker::PhantomData<core::io::error::ErrorData<core::io::error::CustomOwner>>: core::marker::Freeze, &'static str: core::marker::Freeze, alloc::string::String: core::marker::Freeze, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::marker::PhantomData<u8>: core::marker::Freeze, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::marker::PhantomData<(dyn core::error::Error + core::marker::Sync + core::marker::Send)>: core::marker::Freeze
+impl core::marker::Move for clipboard_history_client_sdk::ui_actor::CommandError
+impl core::marker::Send for clipboard_history_client_sdk::ui_actor::CommandError where core::io::error::repr::Repr: core::marker::Send, &'static str: core::marker::Send, alloc::string::String: core::marker::Send, alloc::raw_vec::RawVecInner: core::marker::Send, alloc::boxed::BoxRaw<(dyn core::error::Error + core::marker::Sync + core::marker::Send)>: core::marker::Send
+impl core::marker::Sync for clipboard_history_client_sdk::ui_actor::CommandError where core::io::error::repr::Repr: core::marker::Sync, alloc::string::String: core::marker::Sync, alloc::raw_vec::RawVecInner: core::marker::Sync, alloc::boxed::BoxRaw<(dyn core::error::Error + core::marker::Sync + core::marker::Send)>: core::marker::Sync
+impl core::marker::Unpin for clipboard_history_client_sdk::ui_actor::CommandError where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Unpin, &'static core::io::error::SimpleMessage: core::marker::Unpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Unpin, &'static str: core::marker::Unpin, alloc::string::String: core::marker::Unpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Unpin, alloc::boxed::Box<(dyn core::error::Error + core::marker::Sync + core::marker::Send)>: core::marker::Unpin
+impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::ui_actor::CommandError where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::marker::PhantomData<core::io::error::ErrorData<core::io::error::CustomOwner>>: core::marker::UnsafeUnpin, &'static str: core::marker::UnsafeUnpin, alloc::string::String: core::marker::UnsafeUnpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::marker::PhantomData<u8>: core::marker::UnsafeUnpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::marker::PhantomData<(dyn core::error::Error + core::marker::Sync + core::marker::Send)>: core::marker::UnsafeUnpin
 impl !core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::ui_actor::CommandError
 impl !core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::ui_actor::CommandError
 impl<E> error_stack::report::IntoReport for clipboard_history_client_sdk::ui_actor::CommandError where E: core::convert::Into<error_stack::report::Report<E>>
@@ -1119,11 +1165,13 @@ pub clipboard_history_client_sdk::ui_actor::Message::Pasted
 pub clipboard_history_client_sdk::ui_actor::Message::SearchResults(alloc::boxed::Box<[clipboard_history_client_sdk::ui_actor::UiEntry]>)
 impl core::fmt::Debug for clipboard_history_client_sdk::ui_actor::Message
 pub fn clipboard_history_client_sdk::ui_actor::Message::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
-impl core::marker::Freeze for clipboard_history_client_sdk::ui_actor::Message
-impl core::marker::Send for clipboard_history_client_sdk::ui_actor::Message
-impl core::marker::Sync for clipboard_history_client_sdk::ui_actor::Message
-impl core::marker::Unpin for clipboard_history_client_sdk::ui_actor::Message
-impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::ui_actor::Message
+impl core::marker::Forget for clipboard_history_client_sdk::ui_actor::Message
+impl core::marker::Freeze for clipboard_history_client_sdk::ui_actor::Message where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::marker::PhantomData<core::io::error::ErrorData<core::io::error::CustomOwner>>: core::marker::Freeze, &'static str: core::marker::Freeze, alloc::string::String: core::marker::Freeze, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::marker::PhantomData<u8>: core::marker::Freeze, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::marker::PhantomData<(dyn core::error::Error + core::marker::Sync + core::marker::Send)>: core::marker::Freeze, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::marker::PhantomData<[clipboard_history_client_sdk::ui_actor::UiEntry]>: core::marker::Freeze, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::marker::PhantomData<str>: core::marker::Freeze, core::num::niche_types::I32NotAllOnes: core::marker::Freeze
+impl core::marker::Move for clipboard_history_client_sdk::ui_actor::Message
+impl core::marker::Send for clipboard_history_client_sdk::ui_actor::Message where core::io::error::repr::Repr: core::marker::Send, &'static str: core::marker::Send, alloc::string::String: core::marker::Send, alloc::raw_vec::RawVecInner: core::marker::Send, alloc::boxed::BoxRaw<(dyn core::error::Error + core::marker::Sync + core::marker::Send)>: core::marker::Send, alloc::boxed::BoxRaw<[clipboard_history_client_sdk::ui_actor::UiEntry]>: core::marker::Send, alloc::boxed::BoxRaw<str>: core::marker::Send, core::num::niche_types::I32NotAllOnes: core::marker::Send
+impl core::marker::Sync for clipboard_history_client_sdk::ui_actor::Message where core::io::error::repr::Repr: core::marker::Sync, alloc::string::String: core::marker::Sync, alloc::raw_vec::RawVecInner: core::marker::Sync, alloc::boxed::BoxRaw<(dyn core::error::Error + core::marker::Sync + core::marker::Send)>: core::marker::Sync, alloc::boxed::BoxRaw<[clipboard_history_client_sdk::ui_actor::UiEntry]>: core::marker::Sync, alloc::boxed::BoxRaw<str>: core::marker::Sync, core::num::niche_types::I32NotAllOnes: core::marker::Sync
+impl core::marker::Unpin for clipboard_history_client_sdk::ui_actor::Message where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Unpin, &'static core::io::error::SimpleMessage: core::marker::Unpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Unpin, &'static str: core::marker::Unpin, alloc::string::String: core::marker::Unpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Unpin, alloc::boxed::Box<(dyn core::error::Error + core::marker::Sync + core::marker::Send)>: core::marker::Unpin, alloc::boxed::Box<[clipboard_history_client_sdk::ui_actor::UiEntry]>: core::marker::Unpin, alloc::boxed::Box<str>: core::marker::Unpin, core::num::niche_types::I32NotAllOnes: core::marker::Unpin
+impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::ui_actor::Message where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::marker::PhantomData<core::io::error::ErrorData<core::io::error::CustomOwner>>: core::marker::UnsafeUnpin, &'static str: core::marker::UnsafeUnpin, alloc::string::String: core::marker::UnsafeUnpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::marker::PhantomData<u8>: core::marker::UnsafeUnpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::marker::PhantomData<(dyn core::error::Error + core::marker::Sync + core::marker::Send)>: core::marker::UnsafeUnpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::marker::PhantomData<[clipboard_history_client_sdk::ui_actor::UiEntry]>: core::marker::UnsafeUnpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::marker::PhantomData<str>: core::marker::UnsafeUnpin, core::num::niche_types::I32NotAllOnes: core::marker::UnsafeUnpin
 impl !core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::ui_actor::Message
 impl !core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::ui_actor::Message
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Initialized, zerocopy::pointer::invariant::Initialized> for clipboard_history_client_sdk::ui_actor::Message where ST: ?core::marker::Sized, DT: ?core::marker::Sized
@@ -1171,7 +1219,9 @@ impl core::hash::Hash for clipboard_history_client_sdk::ui_actor::SearchKind
 pub fn clipboard_history_client_sdk::ui_actor::SearchKind::hash<__H: core::hash::Hasher>(&self, &mut __H)
 impl core::marker::Copy for clipboard_history_client_sdk::ui_actor::SearchKind
 impl core::marker::StructuralPartialEq for clipboard_history_client_sdk::ui_actor::SearchKind
+impl core::marker::Forget for clipboard_history_client_sdk::ui_actor::SearchKind
 impl core::marker::Freeze for clipboard_history_client_sdk::ui_actor::SearchKind
+impl core::marker::Move for clipboard_history_client_sdk::ui_actor::SearchKind
 impl core::marker::Send for clipboard_history_client_sdk::ui_actor::SearchKind
 impl core::marker::Sync for clipboard_history_client_sdk::ui_actor::SearchKind
 impl core::marker::Unpin for clipboard_history_client_sdk::ui_actor::SearchKind
@@ -1228,11 +1278,13 @@ impl clipboard_history_client_sdk::ui_actor::UiEntryCache
 pub const fn clipboard_history_client_sdk::ui_actor::UiEntryCache::is_text(&self) -> bool
 impl core::fmt::Debug for clipboard_history_client_sdk::ui_actor::UiEntryCache
 pub fn clipboard_history_client_sdk::ui_actor::UiEntryCache::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
-impl core::marker::Freeze for clipboard_history_client_sdk::ui_actor::UiEntryCache
-impl core::marker::Send for clipboard_history_client_sdk::ui_actor::UiEntryCache
-impl core::marker::Sync for clipboard_history_client_sdk::ui_actor::UiEntryCache
-impl core::marker::Unpin for clipboard_history_client_sdk::ui_actor::UiEntryCache
-impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::ui_actor::UiEntryCache
+impl core::marker::Forget for clipboard_history_client_sdk::ui_actor::UiEntryCache
+impl core::marker::Freeze for clipboard_history_client_sdk::ui_actor::UiEntryCache where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::marker::PhantomData<str>: core::marker::Freeze, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::marker::PhantomData<core::io::error::ErrorData<core::io::error::CustomOwner>>: core::marker::Freeze, &'static str: core::marker::Freeze, alloc::string::String: core::marker::Freeze
+impl core::marker::Move for clipboard_history_client_sdk::ui_actor::UiEntryCache
+impl core::marker::Send for clipboard_history_client_sdk::ui_actor::UiEntryCache where alloc::boxed::BoxRaw<str>: core::marker::Send, core::io::error::repr::Repr: core::marker::Send, &'static str: core::marker::Send, alloc::string::String: core::marker::Send
+impl core::marker::Sync for clipboard_history_client_sdk::ui_actor::UiEntryCache where alloc::boxed::BoxRaw<str>: core::marker::Sync, core::io::error::repr::Repr: core::marker::Sync, alloc::string::String: core::marker::Sync
+impl core::marker::Unpin for clipboard_history_client_sdk::ui_actor::UiEntryCache where alloc::boxed::Box<str>: core::marker::Unpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Unpin, &'static core::io::error::SimpleMessage: core::marker::Unpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Unpin, &'static str: core::marker::Unpin, alloc::string::String: core::marker::Unpin
+impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::ui_actor::UiEntryCache where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::marker::PhantomData<str>: core::marker::UnsafeUnpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::marker::PhantomData<core::io::error::ErrorData<core::io::error::CustomOwner>>: core::marker::UnsafeUnpin, &'static str: core::marker::UnsafeUnpin, alloc::string::String: core::marker::UnsafeUnpin
 impl !core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::ui_actor::UiEntryCache
 impl !core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::ui_actor::UiEntryCache
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Initialized, zerocopy::pointer::invariant::Initialized> for clipboard_history_client_sdk::ui_actor::UiEntryCache where ST: ?core::marker::Sized, DT: ?core::marker::Sized
@@ -1268,13 +1320,15 @@ pub clipboard_history_client_sdk::ui_actor::DetailedEntry::full_text: core::opti
 pub clipboard_history_client_sdk::ui_actor::DetailedEntry::mime_type: alloc::boxed::Box<str>
 impl core::fmt::Debug for clipboard_history_client_sdk::ui_actor::DetailedEntry
 pub fn clipboard_history_client_sdk::ui_actor::DetailedEntry::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
-impl core::marker::Freeze for clipboard_history_client_sdk::ui_actor::DetailedEntry
-impl core::marker::Send for clipboard_history_client_sdk::ui_actor::DetailedEntry
-impl core::marker::Sync for clipboard_history_client_sdk::ui_actor::DetailedEntry
-impl core::marker::Unpin for clipboard_history_client_sdk::ui_actor::DetailedEntry
-impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::ui_actor::DetailedEntry
+impl core::marker::Forget for clipboard_history_client_sdk::ui_actor::DetailedEntry
+impl core::marker::Freeze for clipboard_history_client_sdk::ui_actor::DetailedEntry where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::marker::PhantomData<str>: core::marker::Freeze
+impl core::marker::Move for clipboard_history_client_sdk::ui_actor::DetailedEntry
+impl core::marker::Send for clipboard_history_client_sdk::ui_actor::DetailedEntry where alloc::boxed::BoxRaw<str>: core::marker::Send
+impl core::marker::Sync for clipboard_history_client_sdk::ui_actor::DetailedEntry where alloc::boxed::BoxRaw<str>: core::marker::Sync
+impl core::marker::Unpin for clipboard_history_client_sdk::ui_actor::DetailedEntry where alloc::boxed::Box<str>: core::marker::Unpin
+impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::ui_actor::DetailedEntry where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::marker::PhantomData<str>: core::marker::UnsafeUnpin
 impl core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::ui_actor::DetailedEntry
-impl core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::ui_actor::DetailedEntry
+impl core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::ui_actor::DetailedEntry where alloc::boxed::BoxRaw<str>: core::panic::unwind_safe::UnwindSafe
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Initialized, zerocopy::pointer::invariant::Initialized> for clipboard_history_client_sdk::ui_actor::DetailedEntry where ST: ?core::marker::Sized, DT: ?core::marker::Sized
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Uninit, zerocopy::pointer::invariant::Uninit> for clipboard_history_client_sdk::ui_actor::DetailedEntry where ST: ?core::marker::Sized, DT: ?core::marker::Sized
 impl<T, U> core::convert::Into<U> for clipboard_history_client_sdk::ui_actor::DetailedEntry where U: core::convert::From<T>
@@ -1308,11 +1362,13 @@ pub clipboard_history_client_sdk::ui_actor::UiEntry::cache: clipboard_history_cl
 pub clipboard_history_client_sdk::ui_actor::UiEntry::entry: clipboard_history_client_sdk::Entry
 impl core::fmt::Debug for clipboard_history_client_sdk::ui_actor::UiEntry
 pub fn clipboard_history_client_sdk::ui_actor::UiEntry::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
-impl core::marker::Freeze for clipboard_history_client_sdk::ui_actor::UiEntry
-impl core::marker::Send for clipboard_history_client_sdk::ui_actor::UiEntry
-impl core::marker::Sync for clipboard_history_client_sdk::ui_actor::UiEntry
-impl core::marker::Unpin for clipboard_history_client_sdk::ui_actor::UiEntry
-impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::ui_actor::UiEntry
+impl core::marker::Forget for clipboard_history_client_sdk::ui_actor::UiEntry
+impl core::marker::Freeze for clipboard_history_client_sdk::ui_actor::UiEntry where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::marker::PhantomData<str>: core::marker::Freeze, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::marker::PhantomData<core::io::error::ErrorData<core::io::error::CustomOwner>>: core::marker::Freeze, &'static str: core::marker::Freeze, alloc::string::String: core::marker::Freeze
+impl core::marker::Move for clipboard_history_client_sdk::ui_actor::UiEntry
+impl core::marker::Send for clipboard_history_client_sdk::ui_actor::UiEntry where alloc::boxed::BoxRaw<str>: core::marker::Send, core::io::error::repr::Repr: core::marker::Send, &'static str: core::marker::Send, alloc::string::String: core::marker::Send
+impl core::marker::Sync for clipboard_history_client_sdk::ui_actor::UiEntry where alloc::boxed::BoxRaw<str>: core::marker::Sync, core::io::error::repr::Repr: core::marker::Sync, alloc::string::String: core::marker::Sync
+impl core::marker::Unpin for clipboard_history_client_sdk::ui_actor::UiEntry where alloc::boxed::Box<str>: core::marker::Unpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Unpin, &'static core::io::error::SimpleMessage: core::marker::Unpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Unpin, &'static str: core::marker::Unpin, alloc::string::String: core::marker::Unpin
+impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::ui_actor::UiEntry where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::marker::PhantomData<str>: core::marker::UnsafeUnpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::marker::PhantomData<core::io::error::ErrorData<core::io::error::CustomOwner>>: core::marker::UnsafeUnpin, &'static str: core::marker::UnsafeUnpin, alloc::string::String: core::marker::UnsafeUnpin
 impl !core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::ui_actor::UiEntry
 impl !core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::ui_actor::UiEntry
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Initialized, zerocopy::pointer::invariant::Initialized> for clipboard_history_client_sdk::ui_actor::UiEntry where ST: ?core::marker::Sized, DT: ?core::marker::Sized
@@ -1359,13 +1415,15 @@ impl<Id: core::default::Default> core::default::Default for clipboard_history_cl
 pub fn clipboard_history_client_sdk::watcher_utils::best_target::BestMimeTypeFinder<Id>::default() -> Self
 impl<Id: core::fmt::Debug> core::fmt::Debug for clipboard_history_client_sdk::watcher_utils::best_target::BestMimeTypeFinder<Id>
 pub fn clipboard_history_client_sdk::watcher_utils::best_target::BestMimeTypeFinder<Id>::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
-impl<Id> core::marker::Freeze for clipboard_history_client_sdk::watcher_utils::best_target::BestMimeTypeFinder<Id> where KnownSeenMimes<Id>: core::marker::Freeze
-impl<Id> core::marker::Send for clipboard_history_client_sdk::watcher_utils::best_target::BestMimeTypeFinder<Id> where KnownSeenMimes<Id>: core::marker::Send
-impl<Id> core::marker::Sync for clipboard_history_client_sdk::watcher_utils::best_target::BestMimeTypeFinder<Id> where KnownSeenMimes<Id>: core::marker::Sync
-impl<Id> core::marker::Unpin for clipboard_history_client_sdk::watcher_utils::best_target::BestMimeTypeFinder<Id> where KnownSeenMimes<Id>: core::marker::Unpin
-impl<Id> core::marker::UnsafeUnpin for clipboard_history_client_sdk::watcher_utils::best_target::BestMimeTypeFinder<Id> where KnownSeenMimes<Id>: core::marker::UnsafeUnpin
-impl<Id> core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::watcher_utils::best_target::BestMimeTypeFinder<Id> where KnownSeenMimes<Id>: core::panic::unwind_safe::RefUnwindSafe
-impl<Id> core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::watcher_utils::best_target::BestMimeTypeFinder<Id> where KnownSeenMimes<Id>: core::panic::unwind_safe::UnwindSafe
+impl<Id> core::marker::Forget for clipboard_history_client_sdk::watcher_utils::best_target::BestMimeTypeFinder<Id>
+impl<Id> core::marker::Freeze for clipboard_history_client_sdk::watcher_utils::best_target::BestMimeTypeFinder<Id> where Id: core::marker::Freeze
+impl<Id> core::marker::Move for clipboard_history_client_sdk::watcher_utils::best_target::BestMimeTypeFinder<Id>
+impl<Id> core::marker::Send for clipboard_history_client_sdk::watcher_utils::best_target::BestMimeTypeFinder<Id> where Id: core::marker::Send
+impl<Id> core::marker::Sync for clipboard_history_client_sdk::watcher_utils::best_target::BestMimeTypeFinder<Id> where Id: core::marker::Sync
+impl<Id> core::marker::Unpin for clipboard_history_client_sdk::watcher_utils::best_target::BestMimeTypeFinder<Id> where Id: core::marker::Unpin
+impl<Id> core::marker::UnsafeUnpin for clipboard_history_client_sdk::watcher_utils::best_target::BestMimeTypeFinder<Id> where Id: core::marker::UnsafeUnpin
+impl<Id> core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::watcher_utils::best_target::BestMimeTypeFinder<Id> where Id: core::panic::unwind_safe::RefUnwindSafe
+impl<Id> core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::watcher_utils::best_target::BestMimeTypeFinder<Id> where Id: core::panic::unwind_safe::UnwindSafe
 impl<R, P> lebe::io::ReadPrimitive<R> for clipboard_history_client_sdk::watcher_utils::best_target::BestMimeTypeFinder<Id> where R: alloc::io::read::Read + lebe::io::ReadEndian<P>, P: core::default::Default
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Initialized, zerocopy::pointer::invariant::Initialized> for clipboard_history_client_sdk::watcher_utils::best_target::BestMimeTypeFinder<Id> where ST: ?core::marker::Sized, DT: ?core::marker::Sized
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Uninit, zerocopy::pointer::invariant::Uninit> for clipboard_history_client_sdk::watcher_utils::best_target::BestMimeTypeFinder<Id> where ST: ?core::marker::Sized, DT: ?core::marker::Sized
@@ -1404,13 +1462,15 @@ pub fn clipboard_history_client_sdk::watcher_utils::deduplication::CopyData<'a>:
 impl<'a> core::fmt::Debug for clipboard_history_client_sdk::watcher_utils::deduplication::CopyData<'a>
 pub fn clipboard_history_client_sdk::watcher_utils::deduplication::CopyData<'a>::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
 impl<'a> core::marker::Copy for clipboard_history_client_sdk::watcher_utils::deduplication::CopyData<'a>
-impl<'a> core::marker::Freeze for clipboard_history_client_sdk::watcher_utils::deduplication::CopyData<'a>
-impl<'a> core::marker::Send for clipboard_history_client_sdk::watcher_utils::deduplication::CopyData<'a>
-impl<'a> core::marker::Sync for clipboard_history_client_sdk::watcher_utils::deduplication::CopyData<'a>
-impl<'a> core::marker::Unpin for clipboard_history_client_sdk::watcher_utils::deduplication::CopyData<'a>
-impl<'a> core::marker::UnsafeUnpin for clipboard_history_client_sdk::watcher_utils::deduplication::CopyData<'a>
-impl<'a> core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::watcher_utils::deduplication::CopyData<'a>
-impl<'a> core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::watcher_utils::deduplication::CopyData<'a>
+impl<'a> core::marker::Forget for clipboard_history_client_sdk::watcher_utils::deduplication::CopyData<'a>
+impl<'a> core::marker::Freeze for clipboard_history_client_sdk::watcher_utils::deduplication::CopyData<'a> where &'a [u8]: core::marker::Freeze, &'a std::fs::File: core::marker::Freeze
+impl<'a> core::marker::Move for clipboard_history_client_sdk::watcher_utils::deduplication::CopyData<'a>
+impl<'a> core::marker::Send for clipboard_history_client_sdk::watcher_utils::deduplication::CopyData<'a> where &'a [u8]: core::marker::Send, &'a std::fs::File: core::marker::Send
+impl<'a> core::marker::Sync for clipboard_history_client_sdk::watcher_utils::deduplication::CopyData<'a> where core::num::niche_types::I32NotAllOnes: core::marker::Sync
+impl<'a> core::marker::Unpin for clipboard_history_client_sdk::watcher_utils::deduplication::CopyData<'a> where &'a [u8]: core::marker::Unpin, &'a std::fs::File: core::marker::Unpin
+impl<'a> core::marker::UnsafeUnpin for clipboard_history_client_sdk::watcher_utils::deduplication::CopyData<'a> where &'a [u8]: core::marker::UnsafeUnpin, &'a std::fs::File: core::marker::UnsafeUnpin
+impl<'a> core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::watcher_utils::deduplication::CopyData<'a> where core::num::niche_types::I32NotAllOnes: core::panic::unwind_safe::RefUnwindSafe
+impl<'a> core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::watcher_utils::deduplication::CopyData<'a> where &'a [u8]: core::panic::unwind_safe::UnwindSafe, &'a std::fs::File: core::panic::unwind_safe::UnwindSafe
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Initialized, zerocopy::pointer::invariant::Initialized> for clipboard_history_client_sdk::watcher_utils::deduplication::CopyData<'a> where ST: ?core::marker::Sized, DT: ?core::marker::Sized
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Uninit, zerocopy::pointer::invariant::Uninit> for clipboard_history_client_sdk::watcher_utils::deduplication::CopyData<'a> where ST: ?core::marker::Sized, DT: ?core::marker::Sized
 impl<T, U> core::convert::Into<U> for clipboard_history_client_sdk::watcher_utils::deduplication::CopyData<'a> where U: core::convert::From<T>
@@ -1451,13 +1511,15 @@ pub fn clipboard_history_client_sdk::watcher_utils::deduplication::CopyDeduplica
 pub fn clipboard_history_client_sdk::watcher_utils::deduplication::CopyDeduplication::hash(clipboard_history_client_sdk::watcher_utils::deduplication::CopyData<'_>, u64) -> u64
 pub fn clipboard_history_client_sdk::watcher_utils::deduplication::CopyDeduplication::new() -> core::result::Result<Self, clipboard_history_core::Error>
 pub fn clipboard_history_client_sdk::watcher_utils::deduplication::CopyDeduplication::remember(&mut self, u64, u64)
-impl core::marker::Freeze for clipboard_history_client_sdk::watcher_utils::deduplication::CopyDeduplication
-impl core::marker::Send for clipboard_history_client_sdk::watcher_utils::deduplication::CopyDeduplication
-impl core::marker::Sync for clipboard_history_client_sdk::watcher_utils::deduplication::CopyDeduplication
-impl core::marker::Unpin for clipboard_history_client_sdk::watcher_utils::deduplication::CopyDeduplication
-impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::watcher_utils::deduplication::CopyDeduplication
-impl core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::watcher_utils::deduplication::CopyDeduplication
-impl core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::watcher_utils::deduplication::CopyDeduplication
+impl core::marker::Forget for clipboard_history_client_sdk::watcher_utils::deduplication::CopyDeduplication
+impl core::marker::Freeze for clipboard_history_client_sdk::watcher_utils::deduplication::CopyDeduplication where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::num::niche_types::I32NotAllOnes: core::marker::Freeze
+impl core::marker::Move for clipboard_history_client_sdk::watcher_utils::deduplication::CopyDeduplication
+impl core::marker::Send for clipboard_history_client_sdk::watcher_utils::deduplication::CopyDeduplication where clipboard_history_core::ring::Mmap: core::marker::Send, core::num::niche_types::I32NotAllOnes: core::marker::Send
+impl core::marker::Sync for clipboard_history_client_sdk::watcher_utils::deduplication::CopyDeduplication where clipboard_history_core::ring::Mmap: core::marker::Sync, core::num::niche_types::I32NotAllOnes: core::marker::Sync
+impl core::marker::Unpin for clipboard_history_client_sdk::watcher_utils::deduplication::CopyDeduplication where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Unpin, core::num::niche_types::I32NotAllOnes: core::marker::Unpin
+impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::watcher_utils::deduplication::CopyDeduplication where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::num::niche_types::I32NotAllOnes: core::marker::UnsafeUnpin
+impl core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::watcher_utils::deduplication::CopyDeduplication where core::num::niche_types::I32NotAllOnes: core::panic::unwind_safe::RefUnwindSafe
+impl core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::watcher_utils::deduplication::CopyDeduplication where core::ptr::non_null::NonNull<u8>: core::panic::unwind_safe::UnwindSafe, core::num::niche_types::I32NotAllOnes: core::panic::unwind_safe::UnwindSafe
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Initialized, zerocopy::pointer::invariant::Initialized> for clipboard_history_client_sdk::watcher_utils::deduplication::CopyDeduplication where ST: ?core::marker::Sized, DT: ?core::marker::Sized
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Uninit, zerocopy::pointer::invariant::Uninit> for clipboard_history_client_sdk::watcher_utils::deduplication::CopyDeduplication where ST: ?core::marker::Sized, DT: ?core::marker::Sized
 impl<T, U> core::convert::Into<U> for clipboard_history_client_sdk::watcher_utils::deduplication::CopyDeduplication where U: core::convert::From<T>
@@ -1509,11 +1571,13 @@ impl core::fmt::Debug for clipboard_history_client_sdk::ClientError
 pub fn clipboard_history_client_sdk::ClientError::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
 impl core::fmt::Display for clipboard_history_client_sdk::ClientError
 pub fn clipboard_history_client_sdk::ClientError::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
-impl core::marker::Freeze for clipboard_history_client_sdk::ClientError
-impl core::marker::Send for clipboard_history_client_sdk::ClientError
-impl core::marker::Sync for clipboard_history_client_sdk::ClientError
-impl core::marker::Unpin for clipboard_history_client_sdk::ClientError
-impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::ClientError
+impl core::marker::Forget for clipboard_history_client_sdk::ClientError
+impl core::marker::Freeze for clipboard_history_client_sdk::ClientError where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::marker::PhantomData<core::io::error::ErrorData<core::io::error::CustomOwner>>: core::marker::Freeze, &'static str: core::marker::Freeze, alloc::string::String: core::marker::Freeze
+impl core::marker::Move for clipboard_history_client_sdk::ClientError
+impl core::marker::Send for clipboard_history_client_sdk::ClientError where core::io::error::repr::Repr: core::marker::Send, &'static str: core::marker::Send, alloc::string::String: core::marker::Send
+impl core::marker::Sync for clipboard_history_client_sdk::ClientError where core::io::error::repr::Repr: core::marker::Sync, alloc::string::String: core::marker::Sync
+impl core::marker::Unpin for clipboard_history_client_sdk::ClientError where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Unpin, &'static core::io::error::SimpleMessage: core::marker::Unpin, https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Unpin, &'static str: core::marker::Unpin, alloc::string::String: core::marker::Unpin
+impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::ClientError where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::marker::PhantomData<core::io::error::ErrorData<core::io::error::CustomOwner>>: core::marker::UnsafeUnpin, &'static str: core::marker::UnsafeUnpin, alloc::string::String: core::marker::UnsafeUnpin
 impl !core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::ClientError
 impl !core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::ClientError
 impl<E> error_stack::report::IntoReport for clipboard_history_client_sdk::ClientError where E: core::convert::Into<error_stack::report::Report<E>>
@@ -1564,7 +1628,9 @@ impl core::hash::Hash for clipboard_history_client_sdk::Kind
 pub fn clipboard_history_client_sdk::Kind::hash<__H: core::hash::Hasher>(&self, &mut __H)
 impl core::marker::Copy for clipboard_history_client_sdk::Kind
 impl core::marker::StructuralPartialEq for clipboard_history_client_sdk::Kind
+impl core::marker::Forget for clipboard_history_client_sdk::Kind
 impl core::marker::Freeze for clipboard_history_client_sdk::Kind
+impl core::marker::Move for clipboard_history_client_sdk::Kind
 impl core::marker::Send for clipboard_history_client_sdk::Kind
 impl core::marker::Sync for clipboard_history_client_sdk::Kind
 impl core::marker::Unpin for clipboard_history_client_sdk::Kind
@@ -1616,13 +1682,15 @@ pub const fn clipboard_history_client_sdk::DatabaseReader::main_ring_mut(&mut se
 pub fn clipboard_history_client_sdk::DatabaseReader::open(&mut std::path::PathBuf) -> core::result::Result<Self, clipboard_history_core::Error>
 impl core::fmt::Debug for clipboard_history_client_sdk::DatabaseReader
 pub fn clipboard_history_client_sdk::DatabaseReader::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
-impl core::marker::Freeze for clipboard_history_client_sdk::DatabaseReader
-impl core::marker::Send for clipboard_history_client_sdk::DatabaseReader
-impl core::marker::Sync for clipboard_history_client_sdk::DatabaseReader
-impl core::marker::Unpin for clipboard_history_client_sdk::DatabaseReader
-impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::DatabaseReader
-impl core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::DatabaseReader
-impl core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::DatabaseReader
+impl core::marker::Forget for clipboard_history_client_sdk::DatabaseReader
+impl core::marker::Freeze for clipboard_history_client_sdk::DatabaseReader where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::num::niche_types::I32NotAllOnes: core::marker::Freeze
+impl core::marker::Move for clipboard_history_client_sdk::DatabaseReader
+impl core::marker::Send for clipboard_history_client_sdk::DatabaseReader where clipboard_history_core::ring::Mmap: core::marker::Send, core::num::niche_types::I32NotAllOnes: core::marker::Send
+impl core::marker::Sync for clipboard_history_client_sdk::DatabaseReader where clipboard_history_core::ring::Mmap: core::marker::Sync, core::num::niche_types::I32NotAllOnes: core::marker::Sync
+impl core::marker::Unpin for clipboard_history_client_sdk::DatabaseReader where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Unpin, core::num::niche_types::I32NotAllOnes: core::marker::Unpin
+impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::DatabaseReader where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::num::niche_types::I32NotAllOnes: core::marker::UnsafeUnpin
+impl core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::DatabaseReader where core::num::niche_types::I32NotAllOnes: core::panic::unwind_safe::RefUnwindSafe
+impl core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::DatabaseReader where core::ptr::non_null::NonNull<u8>: core::panic::unwind_safe::UnwindSafe, core::num::niche_types::I32NotAllOnes: core::panic::unwind_safe::UnwindSafe
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Initialized, zerocopy::pointer::invariant::Initialized> for clipboard_history_client_sdk::DatabaseReader where ST: ?core::marker::Sized, DT: ?core::marker::Sized
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Uninit, zerocopy::pointer::invariant::Uninit> for clipboard_history_client_sdk::DatabaseReader where ST: ?core::marker::Sized, DT: ?core::marker::Sized
 impl<T, U> core::convert::Into<U> for clipboard_history_client_sdk::DatabaseReader where U: core::convert::From<T>
@@ -1668,7 +1736,9 @@ pub fn clipboard_history_client_sdk::Entry::clone(&self) -> Self
 impl core::fmt::Debug for clipboard_history_client_sdk::Entry
 pub fn clipboard_history_client_sdk::Entry::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
 impl core::marker::Copy for clipboard_history_client_sdk::Entry
+impl core::marker::Forget for clipboard_history_client_sdk::Entry
 impl core::marker::Freeze for clipboard_history_client_sdk::Entry
+impl core::marker::Move for clipboard_history_client_sdk::Entry
 impl core::marker::Send for clipboard_history_client_sdk::Entry
 impl core::marker::Sync for clipboard_history_client_sdk::Entry
 impl core::marker::Unpin for clipboard_history_client_sdk::Entry
@@ -1717,13 +1787,15 @@ pub fn clipboard_history_client_sdk::EntryReader::metadata(&self) -> core::optio
 pub fn clipboard_history_client_sdk::EntryReader::open(&mut std::path::PathBuf) -> core::result::Result<Self, clipboard_history_core::Error>
 impl core::fmt::Debug for clipboard_history_client_sdk::EntryReader
 pub fn clipboard_history_client_sdk::EntryReader::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
-impl core::marker::Freeze for clipboard_history_client_sdk::EntryReader
-impl core::marker::Send for clipboard_history_client_sdk::EntryReader
-impl core::marker::Sync for clipboard_history_client_sdk::EntryReader
-impl core::marker::Unpin for clipboard_history_client_sdk::EntryReader
-impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::EntryReader
-impl core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::EntryReader
-impl core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::EntryReader
+impl core::marker::Forget for clipboard_history_client_sdk::EntryReader
+impl core::marker::Freeze for clipboard_history_client_sdk::EntryReader where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Freeze, core::num::niche_types::I32NotAllOnes: core::marker::Freeze
+impl core::marker::Move for clipboard_history_client_sdk::EntryReader
+impl core::marker::Send for clipboard_history_client_sdk::EntryReader where clipboard_history_core::ring::Mmap: core::marker::Send, core::num::niche_types::I32NotAllOnes: core::marker::Send
+impl core::marker::Sync for clipboard_history_client_sdk::EntryReader where clipboard_history_core::ring::Mmap: core::marker::Sync, core::num::niche_types::I32NotAllOnes: core::marker::Sync
+impl core::marker::Unpin for clipboard_history_client_sdk::EntryReader where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::Unpin, core::num::niche_types::I32NotAllOnes: core::marker::Unpin
+impl core::marker::UnsafeUnpin for clipboard_history_client_sdk::EntryReader where https://github.com/rust-lang/rust/issues/123646 is unstable and not supported: core::marker::UnsafeUnpin, core::num::niche_types::I32NotAllOnes: core::marker::UnsafeUnpin
+impl core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::EntryReader where core::num::niche_types::I32NotAllOnes: core::panic::unwind_safe::RefUnwindSafe
+impl core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::EntryReader where core::ptr::non_null::NonNull<u8>: core::panic::unwind_safe::UnwindSafe, core::num::niche_types::I32NotAllOnes: core::panic::unwind_safe::UnwindSafe
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Initialized, zerocopy::pointer::invariant::Initialized> for clipboard_history_client_sdk::EntryReader where ST: ?core::marker::Sized, DT: ?core::marker::Sized
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Uninit, zerocopy::pointer::invariant::Uninit> for clipboard_history_client_sdk::EntryReader where ST: ?core::marker::Sized, DT: ?core::marker::Sized
 impl<T, U> core::convert::Into<U> for clipboard_history_client_sdk::EntryReader where U: core::convert::From<T>
@@ -1764,13 +1836,15 @@ pub type clipboard_history_client_sdk::LoadedEntry<'_, T>::Target = T
 pub fn clipboard_history_client_sdk::LoadedEntry<'_, T>::deref(&self) -> &Self::Target
 impl<T> core::ops::deref::DerefMut for clipboard_history_client_sdk::LoadedEntry<'_, T>
 pub fn clipboard_history_client_sdk::LoadedEntry<'_, T>::deref_mut(&mut self) -> &mut Self::Target
-impl<'a, T> core::marker::Freeze for clipboard_history_client_sdk::LoadedEntry<'a, T> where T: core::marker::Freeze
-impl<'a, T> core::marker::Send for clipboard_history_client_sdk::LoadedEntry<'a, T> where T: core::marker::Send
-impl<'a, T> core::marker::Sync for clipboard_history_client_sdk::LoadedEntry<'a, T> where T: core::marker::Sync
-impl<'a, T> core::marker::Unpin for clipboard_history_client_sdk::LoadedEntry<'a, T> where T: core::marker::Unpin
-impl<'a, T> core::marker::UnsafeUnpin for clipboard_history_client_sdk::LoadedEntry<'a, T> where T: core::marker::UnsafeUnpin
-impl<'a, T> core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::LoadedEntry<'a, T> where T: core::panic::unwind_safe::RefUnwindSafe
-impl<'a, T> core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::LoadedEntry<'a, T> where T: core::panic::unwind_safe::UnwindSafe
+impl<'a, T> core::marker::Forget for clipboard_history_client_sdk::LoadedEntry<'a, T>
+impl<'a, T> core::marker::Freeze for clipboard_history_client_sdk::LoadedEntry<'a, T> where T: core::marker::Freeze, core::num::niche_types::I32NotAllOnes: core::marker::Freeze, core::marker::PhantomData<&'a std::os::fd::owned::OwnedFd>: core::marker::Freeze, core::marker::PhantomData<&'static std::os::fd::owned::OwnedFd>: core::marker::Freeze
+impl<'a, T> core::marker::Move for clipboard_history_client_sdk::LoadedEntry<'a, T>
+impl<'a, T> core::marker::Send for clipboard_history_client_sdk::LoadedEntry<'a, T> where T: core::marker::Send, core::num::niche_types::I32NotAllOnes: core::marker::Send, &'a std::os::fd::owned::OwnedFd: core::marker::Send, &'static std::os::fd::owned::OwnedFd: core::marker::Send
+impl<'a, T> core::marker::Sync for clipboard_history_client_sdk::LoadedEntry<'a, T> where T: core::marker::Sync, core::num::niche_types::I32NotAllOnes: core::marker::Sync
+impl<'a, T> core::marker::Unpin for clipboard_history_client_sdk::LoadedEntry<'a, T> where T: core::marker::Unpin, core::num::niche_types::I32NotAllOnes: core::marker::Unpin, &'a std::os::fd::owned::OwnedFd: core::marker::Unpin, &'static std::os::fd::owned::OwnedFd: core::marker::Unpin
+impl<'a, T> core::marker::UnsafeUnpin for clipboard_history_client_sdk::LoadedEntry<'a, T> where T: core::marker::UnsafeUnpin, core::num::niche_types::I32NotAllOnes: core::marker::UnsafeUnpin, core::marker::PhantomData<&'a std::os::fd::owned::OwnedFd>: core::marker::UnsafeUnpin, core::marker::PhantomData<&'static std::os::fd::owned::OwnedFd>: core::marker::UnsafeUnpin
+impl<'a, T> core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::LoadedEntry<'a, T> where T: core::panic::unwind_safe::RefUnwindSafe, core::num::niche_types::I32NotAllOnes: core::panic::unwind_safe::RefUnwindSafe
+impl<'a, T> core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::LoadedEntry<'a, T> where T: core::panic::unwind_safe::UnwindSafe, core::num::niche_types::I32NotAllOnes: core::panic::unwind_safe::UnwindSafe, &'a std::os::fd::owned::OwnedFd: core::panic::unwind_safe::UnwindSafe, &'static std::os::fd::owned::OwnedFd: core::panic::unwind_safe::UnwindSafe
 impl<P, T> core::ops::deref::Receiver for clipboard_history_client_sdk::LoadedEntry<'a, T> where P: core::ops::deref::Deref<Target = T> + ?core::marker::Sized, T: ?core::marker::Sized
 pub type clipboard_history_client_sdk::LoadedEntry<'a, T>::Target = T
 impl<ST, DT> zerocopy::pointer::invariant::CastableFrom<ST, zerocopy::pointer::invariant::Initialized, zerocopy::pointer::invariant::Initialized> for clipboard_history_client_sdk::LoadedEntry<'a, T> where ST: ?core::marker::Sized, DT: ?core::marker::Sized
@@ -1820,13 +1894,15 @@ impl<'a> core::clone::Clone for clipboard_history_client_sdk::RingReader<'a>
 pub fn clipboard_history_client_sdk::RingReader<'a>::clone(&self) -> Self
 impl<'a> core::fmt::Debug for clipboard_history_client_sdk::RingReader<'a>
 pub fn clipboard_history_client_sdk::RingReader<'a>::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
-impl<'a> core::marker::Freeze for clipboard_history_client_sdk::RingReader<'a>
-impl<'a> core::marker::Send for clipboard_history_client_sdk::RingReader<'a>
-impl<'a> core::marker::Sync for clipboard_history_client_sdk::RingReader<'a>
-impl<'a> core::marker::Unpin for clipboard_history_client_sdk::RingReader<'a>
-impl<'a> core::marker::UnsafeUnpin for clipboard_history_client_sdk::RingReader<'a>
-impl<'a> core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::RingReader<'a>
-impl<'a> core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::RingReader<'a>
+impl<'a> core::marker::Forget for clipboard_history_client_sdk::RingReader<'a>
+impl<'a> core::marker::Freeze for clipboard_history_client_sdk::RingReader<'a> where &'a clipboard_history_core::ring::Ring: core::marker::Freeze
+impl<'a> core::marker::Move for clipboard_history_client_sdk::RingReader<'a>
+impl<'a> core::marker::Send for clipboard_history_client_sdk::RingReader<'a> where &'a clipboard_history_core::ring::Ring: core::marker::Send
+impl<'a> core::marker::Sync for clipboard_history_client_sdk::RingReader<'a> where clipboard_history_core::ring::Mmap: core::marker::Sync, core::num::niche_types::I32NotAllOnes: core::marker::Sync
+impl<'a> core::marker::Unpin for clipboard_history_client_sdk::RingReader<'a> where &'a clipboard_history_core::ring::Ring: core::marker::Unpin
+impl<'a> core::marker::UnsafeUnpin for clipboard_history_client_sdk::RingReader<'a> where &'a clipboard_history_core::ring::Ring: core::marker::UnsafeUnpin
+impl<'a> core::panic::unwind_safe::RefUnwindSafe for clipboard_history_client_sdk::RingReader<'a> where core::num::niche_types::I32NotAllOnes: core::panic::unwind_safe::RefUnwindSafe
+impl<'a> core::panic::unwind_safe::UnwindSafe for clipboard_history_client_sdk::RingReader<'a> where &'a clipboard_history_core::ring::Ring: core::panic::unwind_safe::UnwindSafe
 impl<I> core::iter::traits::collect::IntoIterator for clipboard_history_client_sdk::RingReader<'a> where I: core::iter::traits::iterator::Iterator
 pub type clipboard_history_client_sdk::RingReader<'a>::IntoIter = I
 pub type clipboard_history_client_sdk::RingReader<'a>::Item = <I as core::iter::traits::iterator::Iterator>::Item
